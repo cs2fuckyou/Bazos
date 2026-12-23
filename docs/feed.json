@@ -1,5 +1,325 @@
 [
   {
+    "id": "228100910",
+    "nazev": "Daruji faxový papír",
+    "cena": "Zdarma",
+    "poloha": "Znojmo 671 78",
+    "datum": "16 x",
+    "popis": "zaml. Daruji fax-papír sigma šířka 21 cm délka 30 m.\nOsobní odběr Damnice, Židlochovice, nebo možnost dovézt po dohodě Třebíčsko, Znojemsko, Brněnsko, Břeclavsko, Hodonínsko. Zaslání po domluvě a vložím do PPL boxu, zasilkovnu nemám rád. Nabídka plat ...",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228100910/daruji-faxovy-papir.php",
+    "obrazek": "https://www.bazos.cz/img/1t/910/228100910.jpg"
+  },
+  {
+    "id": "228099890",
+    "nazev": "Lednice",
+    "cena": "Zdarma",
+    "poloha": "Nymburk 288 02",
+    "datum": "33 x",
+    "popis": "Prodám zachovalou lednici, původně za odvoz z druhé ruky. Nechám to tak stejně za odvoz. Lokalita Nymburk. Vše funguje, nechávám z důvodu stěhování, již nevyužiji.",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228099890/lednice.php",
+    "obrazek": "https://www.bazos.cz/img/1t/890/228099890.jpg"
+  },
+  {
+    "id": "228095282",
+    "nazev": "Paltest JT151",
+    "cena": "Zdarma",
+    "poloha": "Kutná Hora 284 01",
+    "datum": "84 x",
+    "popis": "Jen vršek bez stolu.\r\nZa odvoz!",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228095282/paltest-jt151.php",
+    "obrazek": "https://www.bazos.cz/img/1t/282/228095282.jpg"
+  },
+  {
+    "id": "228093487",
+    "nazev": "Sporák Mora 817",
+    "cena": "Zdarma",
+    "poloha": "Brno 637 00",
+    "datum": "172 x",
+    "popis": "Daruji za odvoz kombinovaný sporák Mora 817 (plynová varná deska, el. trouba)\r\n\r\nK vyzvednutí v Brně-Jundrov",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228093487/sporak-mora-817.php",
+    "obrazek": "https://www.bazos.cz/img/1t/487/228093487.jpg"
+  },
+  {
+    "id": "228101067",
+    "nazev": "Daruji za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Kladno 271 01",
+    "datum": "13 x",
+    "popis": "Zachovalá stěna vhodná do obýváku, ale i do dětského pokoje.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228101067/daruji-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/067/228101067.jpg"
+  },
+  {
+    "id": "228098465",
+    "nazev": "Matrace Purtex Trilux 200 × 90 × 12 cm",
+    "cena": "Zdarma",
+    "poloha": "Brno 634 00",
+    "datum": "86 x",
+    "popis": "Prodám matrace Purtex Trilux o rozměrech 200 × 90 × 12 cm, s potahem na zip. Za odvoz v Brně",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228098465/matrace-purtex-trilux-200-90-12-cm.php",
+    "obrazek": "https://www.bazos.cz/img/1t/465/228098465.jpg"
+  },
+  {
+    "id": "228097468",
+    "nazev": "Stará obývací stěna",
+    "cena": "Zdarma",
+    "poloha": "Opava 746 01",
+    "datum": "33 x",
+    "popis": "Daruji za odvoz.Opava",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228097468/stara-obyvaci-stena.php",
+    "obrazek": "https://www.bazos.cz/img/1t/468/228097468.jpg"
+  },
+  {
+    "id": "228097267",
+    "nazev": "Gauč U",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 779 00",
+    "datum": "50 x",
+    "popis": "Nechám za odvoz gauč rozměry 1.5x3.5x2",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228097267/gauc-u.php",
+    "obrazek": "https://www.bazos.cz/img/1t/267/228097267.jpg"
+  },
+  {
+    "id": "228097047",
+    "nazev": "Daruji gauč zdarma za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Jihlava 586 01",
+    "datum": "79 x",
+    "popis": "Dobrý den, přenechám gauč do U... zdarma za pivo\",dovoz není problém šířka 315 cm...",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228097047/daruji-gauc-zdarma-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/047/228097047.jpg"
+  },
+  {
+    "id": "228097023",
+    "nazev": "Daruji stolek 75 x 75 cm",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 783 25",
+    "datum": "27 x",
+    "popis": "Konferenční stolek 75x75cm, výška 43 cm.\nBouzov Svojanov, případně i Mohelnice",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228097023/daruji-stolek-75-x-75-cm.php",
+    "obrazek": "https://www.bazos.cz/img/1t/023/228097023.jpg"
+  },
+  {
+    "id": "228096255",
+    "nazev": "Darujeme za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Rychnov nad Kněžnou 517 54",
+    "datum": "32 x",
+    "popis": "Darujeme za odvoz zachovalý sekretář a v případě zájmu i dvě šatní skříně, vitrínovou skříň + manželskou postel (ta je nyní rozložena, ale dá se složit zpět i s matracemi)\r\nNení podmínkou brát vše, lze se domluvit, který kus chcete.\r\nNa vše se můžete ...",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228096255/darujeme-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/255/228096255.jpg"
+  },
+  {
+    "id": "228095728",
+    "nazev": "ŠATNÍ SKŘÍNĚ SE ZRCADLY",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 779 00",
+    "datum": "42 x",
+    "popis": "šatní skříně za odvoz.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228095728/satni-skrine-se-zrcadly.php",
+    "obrazek": "https://www.bazos.cz/img/1t/728/228095728.jpg"
+  },
+  {
+    "id": "228093471",
+    "nazev": "Daruji dveře",
+    "cena": "Zdarma",
+    "poloha": "Zlín 765 02",
+    "datum": "41 x",
+    "popis": "Dveře 70 levé.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228093471/daruji-dvere.php",
+    "obrazek": "https://www.bazos.cz/img/1t/471/228093471.jpg"
+  },
+  {
+    "id": "228099846",
+    "nazev": "Brusné pásy - výměna",
+    "cena": "Zdarma",
+    "poloha": "Ústí nad Labem 400 01",
+    "datum": "22 x",
+    "popis": "Z důvodů změny stroje vyměním brusné pásy do pásové brusky. Mám nevyužitých 12ks nových brusných pásů 533/75mm různé hrubosti (+3 použité zánovní) a potřebuji pásy o rozměrech 457/75mm. MOžný i pouze prodej. Poštovní kontakt možný.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228099846/brusne-pasy-vymena.php",
+    "obrazek": "https://www.bazos.cz/img/1t/846/228099846.jpg"
+  },
+  {
+    "id": "228098559",
+    "nazev": "Zaclona retro sitovana",
+    "cena": "Zdarma",
+    "poloha": "Klatovy 339 01",
+    "datum": "11 x",
+    "popis": "Dobry den. Nabizim zaclonu ktera je zhotovena tzv sitovanim. Jedna se o starou techniku kdy se udelaji nejdrive ctverecky a do nich se vsivaji ornamenty viz foto. 200*160. Mozno predat v Praze na lince A.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228098559/zaclona-retro-sitovana.php",
+    "obrazek": "https://www.bazos.cz/img/1t/559/228098559.jpg"
+  },
+  {
+    "id": "228097933",
+    "nazev": "Stojánek na vánoční stromek",
+    "cena": "Zdarma",
+    "poloha": "Náchod 549 41",
+    "datum": "36 x",
+    "popis": "Daruji použitý stojánek.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228097933/stojanek-na-vanocni-stromek.php",
+    "obrazek": "https://www.bazos.cz/img/1t/933/228097933.jpg"
+  },
+  {
+    "id": "228095298",
+    "nazev": "Polystyren",
+    "cena": "Zdarma",
+    "poloha": "Havlíčkův Brod 582 22",
+    "datum": "63 x",
+    "popis": "Daruji starý polystyren sundany ze střechy. Desky 2x1m tloušťka 12cm. Pri sundávání se desky trochu otrhali. Nutno opracovat na další použití.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228095298/polystyren.php",
+    "obrazek": "https://www.bazos.cz/img/1t/298/228095298.jpg"
+  },
+  {
+    "id": "228094885",
+    "nazev": "Cihly za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Mladá Boleslav 293 01",
+    "datum": "38 x",
+    "popis": "Nabízím větší množství cihel za odvoz. Jsou očištěné a připravené na odvoz.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228094885/cihly-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/885/228094885.jpg"
+  },
+  {
+    "id": "228094753",
+    "nazev": "Zemina za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Domažlice 345 02",
+    "datum": "26 x",
+    "popis": "Daruji hlínu za odvoz. Zemina se nachází v obci Kout na Šumavě. Více informací po telefonu.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228094753/zemina-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/753/228094753.jpg"
+  },
+  {
+    "id": "228094365",
+    "nazev": "Kufry parkside",
+    "cena": "Zdarma",
+    "poloha": "Blansko 679 62",
+    "datum": "250 x",
+    "popis": "Daruji za odvoz celou hromadu prázdných kufrů Parkside. Pouze vše najednou, nerezervuji",
+    "odkaz": "https://dum.bazos.cz/inzerat/228094365/kufry-parkside.php",
+    "obrazek": "https://www.bazos.cz/img/1t/365/228094365.jpg"
+  },
+  {
+    "id": "228066331",
+    "nazev": "Skříň, židle, stromeček",
+    "cena": "Zdarma",
+    "poloha": "Ostrava 709 00",
+    "datum": "93 x",
+    "popis": "Skříň, jedna židle a vánoční stromeček za odvoz. Pouze vše dohromady.\r\nJen osobní odběr Ostrava - Mar. Hory.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228066331/vybaveni-domacnosti-vse-za-500-kc.php",
+    "obrazek": "https://www.bazos.cz/img/1t/331/228066331.jpg?t=1798034059"
+  },
+  {
+    "id": "227397104",
+    "nazev": "Jídelní židlička  PegPerego prima pappa diner za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Brno 618 00",
+    "datum": "376 x",
+    "popis": "Koupena zde na bazoši za 1200, daruji za odvoz. Špinavý pás, upadává krytka, jinak plně funkční.",
+    "odkaz": "https://deti.bazos.cz/inzerat/227397104/jidelni-zidlicka-pegperego-prima-pappa-diner.php",
+    "obrazek": "https://www.bazos.cz/img/1t/104/227397104.jpg?t=1798042008"
+  },
+  {
+    "id": "228099696",
+    "nazev": "Dětský regál / botník (za odvoz)",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 301 00",
+    "datum": "24 x",
+    "popis": "Daruji dětský regál/botník. Náleží k němu textilní pořadače, jsou součástí, jen nejsou nafoceny. Za odvoz.",
+    "odkaz": "https://deti.bazos.cz/inzerat/228099696/detsky-regal.php",
+    "obrazek": "https://www.bazos.cz/img/1t/696/228099696.jpg?t=1798047810"
+  },
+  {
+    "id": "228099642",
+    "nazev": "Dětská vanička Ikea (za odvoz)",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 301 00",
+    "datum": "17 x",
+    "popis": "Daruji dětskou vaničku IKEA. Za odvoz.",
+    "odkaz": "https://deti.bazos.cz/inzerat/228099642/detska-vanicka-ikea.php",
+    "obrazek": "https://www.bazos.cz/img/1t/642/228099642.jpg?t=1798047732"
+  },
+  {
+    "id": "228096261",
+    "nazev": "Hračky -  různé pro menší děti",
+    "cena": "Zdarma",
+    "poloha": "Prachatice 384 11",
+    "datum": "23 x",
+    "popis": "Autíčka a kostky, robotický pejsek, atd. viz foto\nVěnuji za odvoz nebo pošlu za poštovné.",
+    "odkaz": "https://deti.bazos.cz/inzerat/228096261/hracky-ruzne-pro-mensi-deti.php",
+    "obrazek": "https://www.bazos.cz/img/1t/261/228096261.jpg"
+  },
+  {
+    "id": "228100915",
+    "nazev": "Daruji držáčky svíček",
+    "cena": "Zdarma",
+    "poloha": "Znojmo 671 78",
+    "datum": "16 x",
+    "popis": "Daruju nevyužité držáky svíček 5 ks držák svíčky. Osobní odběr Damnice, Židlochovice, nebo možnost dovézt po dohodě Třebíčsko, Znojemsko, Brněnsko, Břeclavsko, Hodonínsko. Zaslání po domluvě. Nabídka platí do smazání. (tel., wcap, SMS, na @ moc necho ...",
+    "odkaz": "https://sport.bazos.cz/inzerat/228100915/daruju-duse-na-kola.php",
+    "obrazek": "https://www.bazos.cz/img/1t/915/228100915.jpg"
+  },
+  {
+    "id": "228094348",
+    "nazev": "Zimni Pneumatiky Michelin 165/70 R14",
+    "cena": "Zdarma",
+    "poloha": "Vsetín 756 11",
+    "datum": "29 x",
+    "popis": "Vzorek 4,5-5 mm.Zbyly ze stareho auta.V případě zájmu pište volejte.",
+    "odkaz": "https://auto.bazos.cz/inzerat/228094348/zimni-pneumatiky-michelin-16570-r14.php",
+    "obrazek": "https://www.bazos.cz/img/1t/348/228094348.jpg"
+  },
+  {
+    "id": "228100841",
+    "nazev": "Daruju obaly DVD CD",
+    "cena": "Zdarma",
+    "poloha": "Znojmo 671 78",
+    "datum": "13 x",
+    "popis": "Daruju nové obaly CD DVD. Osobní odběr Damnice, Židlochovice, nebo možnost dovézt po dohodě Třebíčsko, Znojemsko, Brněnsko, Břeclavsko, Hodonínsko. Zaslání po domluvě. Nabídka platí do smazání. (tel., wcap, SMS, na @ moc nechodím, ale hlavně tam napi ...",
+    "odkaz": "https://hudba.bazos.cz/inzerat/228100841/daruju-obaly-dvd-cd.php",
+    "obrazek": "https://www.bazos.cz/img/1t/841/228100841.jpg"
+  },
+  {
+    "id": "228100398",
+    "nazev": "Med od vlastních vcel.",
+    "cena": "Zdarma",
+    "poloha": "Svitavy 568 02",
+    "datum": "24 x",
+    "popis": "Potřebuji misto ve sklepe a tak prodam cca 10 kg jarniho medu a 40 kg medovicového medu ve sklenících po 950g. Mam i rozbory ze souteze med roku 2026. Cena dohodou, spěchá.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228100398/med-od-vlastnich-vcel.php",
+    "obrazek": "https://www.bazos.cz/img/1t/398/228100398.jpg"
+  },
+  {
+    "id": "228098920",
+    "nazev": "Podvodník tel+420774098885",
+    "cena": "Zdarma",
+    "poloha": "Jihlava 586 01",
+    "datum": "25 x",
+    "popis": "Na toto tel.číslo +420774098885 si dejte pozor!Volají aby vám vybrali účet.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228098920/podvodnik-tel420774098885.php",
+    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
+  },
+  {
+    "id": "228098832",
+    "nazev": "Odvoz",
+    "cena": "Zdarma",
+    "poloha": "Tachov 348 15",
+    "datum": "25 x",
+    "popis": "Více info po tel.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228098832/odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/832/228098832.jpg"
+  },
+  {
+    "id": "228095337",
+    "nazev": "Kapří hlavy a vnitřnosti",
+    "cena": "Zdarma",
+    "poloha": "Jihlava 589 01",
+    "datum": "45 x",
+    "popis": "Daruji kapří hlavy a vnitřnosti – 23.12.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228095337/kapri-hlavy-a-vnitrnosti.php",
+    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
+  },
+  {
     "id": "228087360",
     "nazev": "Daruji turistické průvodce",
     "cena": "Zdarma",
@@ -678,325 +998,5 @@
     "popis": "Daruji použité, ale v dobrém stavu. \r\n- Dialog beruf 2: učebnice\r\n- Dialog beruf 2: pracovní sešit\r\n(autor Karl Heinz Eisfeld, vydavatelství HUEBER).\r\n- Ekonomie stručný přehled: od Jena Švarcová nakladatel CEED",
     "odkaz": "https://knihy.bazos.cz/inzerat/228004489/ucebnice-pracovni-sesit-nemciny-dialog-beruf-2.php",
     "obrazek": "https://www.bazos.cz/img/1t/489/228004489.jpg"
-  },
-  {
-    "id": "227986301",
-    "nazev": "Časopisy Jezdectví",
-    "cena": "Zdarma",
-    "poloha": "Brno 603 00",
-    "datum": "58 x",
-    "popis": "Daruji časopisy Jezdectví, ročníky 1979-1992, osobní převzetí.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227986301/casopisy-jezdectvi.php",
-    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
-  },
-  {
-    "id": "227972232",
-    "nazev": "časopisy Automobil",
-    "cena": "Zdarma",
-    "poloha": "Mladá Boleslav 293 01",
-    "datum": "61 x",
-    "popis": "Prodám jednotlivá čísla časopisu Automobil rok 2021 čísla 2,3,4,5,6,7,8,9 a rok 2022 číslo 4",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227972232/casopisy-automobil.php",
-    "obrazek": "https://www.bazos.cz/img/1t/232/227972232.jpg"
-  },
-  {
-    "id": "227940429",
-    "nazev": "Gymnázium",
-    "cena": "Zdarma",
-    "poloha": "Šumperk 787 01",
-    "datum": "107 x",
-    "popis": "Darují učebnice, všechno najednou",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227940429/gymnazium.php",
-    "obrazek": "https://www.bazos.cz/img/1t/429/227940429.jpg?t=1797676125"
-  },
-  {
-    "id": "227935803",
-    "nazev": "Daruji do Vaší Knihobudky - 50 ks knížek",
-    "cena": "Zdarma",
-    "poloha": "Pardubice 530 02",
-    "datum": "84 x",
-    "popis": "Podmínka knihy jsou označeny našim firemním logem a jsou vybrány námi.\r\n Osobní vyzvednutí v Pardubicích.\r\n Možno další ks knížek již dle vlastního výběru s naším razítkem  1ks á 5Kč, nebo bez razítka vlastní výběr od 10Kč/1ks  \r\nNyní připraveno na  ...",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227935803/daruji-do-vasi-knihobudky-50-ks-knizek.php",
-    "obrazek": "https://www.bazos.cz/img/1t/803/227935803.jpg"
-  },
-  {
-    "id": "227920182",
-    "nazev": "Toulky českou minulostí díl 5",
-    "cena": "Zdarma",
-    "poloha": "Jablonec nad Nisou 468 04",
-    "datum": "63 x",
-    "popis": "Od časů Marie Terezie (1740) do konce napoleonských válek (1815). \r\n\r\nZdarma k objednávce.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227920182/toulky-ceskou-minulosti-dil-5.php",
-    "obrazek": "https://www.bazos.cz/img/1t/182/227920182.jpg"
-  },
-  {
-    "id": "227917932",
-    "nazev": "časopisy cukroví",
-    "cena": "Zdarma",
-    "poloha": "Nymburk 290 01",
-    "datum": "81 x",
-    "popis": "Daruji časopisy o pečení, cukroví a nejlepší recepty. Poděbrady.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227917932/casopisy-cukrovi.php",
-    "obrazek": "https://www.bazos.cz/img/1t/932/227917932.jpg"
-  },
-  {
-    "id": "227914059",
-    "nazev": "Daruji knihy v perfektním stavu",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 326 00",
-    "datum": "271 x",
-    "popis": "Daruji knihy dle vašeho výběru podle fotek. Nejlépe osobní odběr",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227914059/daruji-knihy-v-perfektnim-stavu.php",
-    "obrazek": "https://www.bazos.cz/img/1t/059/227914059.jpg?t=1797940434"
-  },
-  {
-    "id": "227883477",
-    "nazev": "Historie a vojenství",
-    "cena": "Zdarma",
-    "poloha": "Strakonice 387 16",
-    "datum": "95 x",
-    "popis": "Daruji sborník VHÚ z roku 1953 (4) za poštovné.\r\nOsobní předání možné, pak zcela zdarma. Stav viz. fotografie. Preferabilně do dobrých rukou, klubu nadšenců, muzeu, sběrateli...",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227883477/historie-a-vojenstvi.php",
-    "obrazek": "https://www.bazos.cz/img/1t/477/227883477.jpg"
-  },
-  {
-    "id": "227866925",
-    "nazev": "Český jazyk",
-    "cena": "Zdarma",
-    "poloha": "Louny 440 01",
-    "datum": "88 x",
-    "popis": "Daruji učebnici českého jazyka. ISBN\t9788071681809 1994, Fortuna.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227866925/cesky-jazyk.php",
-    "obrazek": "https://www.bazos.cz/img/1t/925/227866925.jpg"
-  },
-  {
-    "id": "227866909",
-    "nazev": "Odmaturuj z literatury",
-    "cena": "Zdarma",
-    "poloha": "Louny 440 01",
-    "datum": "87 x",
-    "popis": "Zdarma. Učebnice - Odmaturuj! z literatury, ISBN 9788086285375 2002. Horší stav, uvolněné listy. Chybí strany od 125-180.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227866909/odmaturuj-z-literatury.php",
-    "obrazek": "https://www.bazos.cz/img/1t/909/227866909.jpg"
-  },
-  {
-    "id": "227866439",
-    "nazev": "knihy za odvoz",
-    "cena": "Zdarma",
-    "poloha": "Mladá Boleslav 293 01",
-    "datum": "135 x",
-    "popis": "Kdo daruje knihy za odvoz??Vyklízíte byt,půdu a nevíte co s knihami?Ráda si pro ně za nějakou maličkost-káva,lahvinka atd..přijedu. Mladá Boleslav a okolí cca do 80 km",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227866439/knihy-za-odvoz.php",
-    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
-  },
-  {
-    "id": "227852964",
-    "nazev": "Casopis Amaterske radio",
-    "cena": "Zdarma",
-    "poloha": "Havlíčkův Brod 582 82",
-    "datum": "157 x",
-    "popis": "Nekolik rocniku cca 83-85, pro fandy, jen tak",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227852964/casopis-amaterske-radio.php",
-    "obrazek": "https://www.bazos.cz/img/1t/964/227852964.jpg"
-  },
-  {
-    "id": "227849692",
-    "nazev": "Učebnice",
-    "cena": "Zdarma",
-    "poloha": "Klatovy 339 01",
-    "datum": "103 x",
-    "popis": "1. fotka\r\nVšechny matematiky jsou ve velmi dobrém stavu, to samé učebnice češtiny, pracovní sešity mají nějaké stránky vypracované, ale z velké části jsou netknuté\r\n\r\n2. fotka\r\nUčebnice němčiny jsou v super stavu, angličtina má pár stránek popsaných, ...",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227849692/ucebnice.php",
-    "obrazek": "https://www.bazos.cz/img/1t/692/227849692.jpg"
-  },
-  {
-    "id": "227814005",
-    "nazev": "odvoz knih",
-    "cena": "Zdarma",
-    "poloha": "Sokolov 357 51",
-    "datum": "100 x",
-    "popis": "Zdědili jste nemovitost s knihovnou plnou knih, je vám proti srsti naházet je do kontejneru a nevíte kam s nima ? Vyberte si ty, které vás zajímají\r\no o zbytek se rádi postaráme. Vyklidíme a odvezeme vše zdarma.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227814005/odvoz-knih.php",
-    "obrazek": "https://www.bazos.cz/img/1t/005/227814005.jpg"
-  },
-  {
-    "id": "227809323",
-    "nazev": "Svět Motorů",
-    "cena": "Zdarma",
-    "poloha": "Kladno 272 01",
-    "datum": "290 x",
-    "popis": "Přepravka SM, staré, nálezový stav, navlhlé z uložení ve sklepení. Zdarma za odvoz nebo nejvyšší nabídce.\n\nK vyzvednutí po domluvě o víkendech 19.-20.12. nebo 26.-27.12.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227809323/svet-motoru.php",
-    "obrazek": "https://www.bazos.cz/img/1t/323/227809323.jpg"
-  },
-  {
-    "id": "227791395",
-    "nazev": "Dětské knihy napr. od Hannah Goldová a pohádky bratří Grimmů",
-    "cena": "Zdarma",
-    "poloha": "Slovensko 987 65",
-    "datum": "106 x",
-    "popis": "predám knihy pre deti mládež, rozprávkové",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227791395/detske-knihy-napr-od-hannah-goldova-a-pohadky-bratri-grimmu.php",
-    "obrazek": "https://www.bazos.cz/img/1t/395/227791395.jpg"
-  },
-  {
-    "id": "227791364",
-    "nazev": "Daruji učebnice za odvoz",
-    "cena": "Zdarma",
-    "poloha": "Zlín 763 61",
-    "datum": "158 x",
-    "popis": "Různé učebnice za odvoz.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227791364/daruji-ucebnice-za-odvoz.php",
-    "obrazek": "https://www.bazos.cz/img/1t/364/227791364.jpg"
-  },
-  {
-    "id": "227782734",
-    "nazev": "Mám záujem o rôzne staré detské leporelá a knihy",
-    "cena": "Zdarma",
-    "poloha": "Slovensko 987 65",
-    "datum": "97 x",
-    "popis": "Mám záujem o rôzne staré detské leporelá a knihy.\r\nAk by niekto chcel podarovať rôzne staré leporelá, či knihy pre deti môžete ma prosím kontaktovať tu do správy.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227782734/mam-zaujem-o-rozne-stare-detske-leporela-a-knihy.php",
-    "obrazek": "https://www.bazos.cz/img/1t/734/227782734.jpg"
-  },
-  {
-    "id": "227735365",
-    "nazev": "Velká obrázková knížka pro malé děti",
-    "cena": "Zdarma",
-    "poloha": "Česká Lípa 470 02",
-    "datum": "113 x",
-    "popis": "Kniha od Mileny Lukešové a Bohumila Říhy, rok vydání 1986, pár stránek uvolněných a jedna lepená, jinak v pořádku. Daruji k nákupu jakékoliv věci z mé nabídky. Posílám Balíkovnou nebo Zásilkovnou.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227735365/velka-obrazkova-knizka-pro-male-deti.php",
-    "obrazek": "https://www.bazos.cz/img/1t/365/227735365.jpg"
-  },
-  {
-    "id": "227727382",
-    "nazev": "2012 world motorcycle championships",
-    "cena": "Zdarma",
-    "poloha": "Prachatice 383 01",
-    "datum": "106 x",
-    "popis": "Nechám za poštovné a balné knihu 2012 world motorcycle championships od autorů Vladimír Rejda, Tomáš Gescheidt, Friedrich Weisse. Skvělý stav.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227727382/2012-world-motorcycle-championships.php",
-    "obrazek": "https://www.bazos.cz/img/1t/382/227727382.jpg"
-  },
-  {
-    "id": "227723394",
-    "nazev": "Bydlení a zeleň na lodžiích, balkónech a terasách",
-    "cena": "Zdarma",
-    "poloha": "České Budějovice 370 10",
-    "datum": "110 x",
-    "popis": "Zbytek ze zrušeného knihkupectví, 7 ks. Původní cena sešitu 28,- Kčs. K osobnímu převzetí na severním okraji Českých Budějovic, případné zaslání jedině po předchozí úhradě poštovného. Děkuji.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227723394/bydleni-a-zelen-na-lodziich-balkonech-a-terasach.php",
-    "obrazek": "https://www.bazos.cz/img/1t/394/227723394.jpg"
-  },
-  {
-    "id": "227723392",
-    "nazev": "Birds Throughout thé World, Leipzig 1978",
-    "cena": "Zdarma",
-    "poloha": "České Budějovice 370 10",
-    "datum": "113 x",
-    "popis": "Viz fota, vydáno roku 1978, vázaná (plátno), stav dobrý. K osobnímu převzetí na severním okraji Českých Budějovic, případné zaslání jedině po předchozí úhradě poštovného. Děkuji.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227723392/birds-throughout-the-world-leipzig-1978.php",
-    "obrazek": "https://www.bazos.cz/img/1t/392/227723392.jpg"
-  },
-  {
-    "id": "227689344",
-    "nazev": "Dílo Mikoláše Alše a  o něm",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 312 00",
-    "datum": "133 x",
-    "popis": "Daruji sadu knih od a o Mikoláši Alši\r\nCelkem 22 knih\r\nViz. vložené foto \r\nNejlépe osobní odběr. Dopravu nehradím.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227689344/dilo-mikolase-alse-a-o-nem.php",
-    "obrazek": "https://www.bazos.cz/img/1t/344/227689344.jpg"
-  },
-  {
-    "id": "227685340",
-    "nazev": "Hrady, Zámky a Tvrze české (1882-1927)",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Labem 400 01",
-    "datum": "123 x",
-    "popis": "Prodám soubor knih\r\nMáme knihy od 1 do 15, kromě čísla 10.\r\n\r\nJsou v různém stavu, některé poničené, jiné téměř netknuté. Všechny mají plný počet stran, žádné nechybí.\r\n\r\nDatum vydání od roku 1882 do roku 1927",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227685340/hrady-zamky-a-tvrze-ceske.php",
-    "obrazek": "https://www.bazos.cz/img/1t/340/227685340.jpg"
-  },
-  {
-    "id": "227610343",
-    "nazev": "Zkušenost hlupáka - kniha - daruji",
-    "cena": "Zdarma",
-    "poloha": "Brno 639 00",
-    "datum": "147 x",
-    "popis": "Daruji",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227610343/zkusenost-hlupaka-kniha-daruji.php",
-    "obrazek": "https://www.bazos.cz/img/1t/343/227610343.jpg"
-  },
-  {
-    "id": "227598160",
-    "nazev": "První čtení v angličtině",
-    "cena": "Zdarma",
-    "poloha": "Frýdek - Místek 739 44",
-    "datum": "156 x",
-    "popis": "Zdarma knihy pro první čtení v angličtině. 2 nejoblíbenější nesou známky použití.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227598160/prvni-cteni-v-anglictine.php",
-    "obrazek": "https://www.bazos.cz/img/1t/160/227598160.jpg"
-  },
-  {
-    "id": "227588903",
-    "nazev": "Kniha Deník mojí mámy",
-    "cena": "Zdarma",
-    "poloha": "Svitavy 572 01",
-    "datum": "146 x",
-    "popis": "Knížka je úplně nová, nepoužitá, vhodná jako dárek nebo na vlastní zápisky.\n\nOsobní předání v Poličce, případně pošlu Zásilkovnou.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227588903/kniha-denik-moji-mamy.php",
-    "obrazek": "https://www.bazos.cz/img/1t/903/227588903.jpg"
-  },
-  {
-    "id": "227564387",
-    "nazev": "Školní atlas světa , přírodopis 7, zeměpis 7",
-    "cena": "Zdarma",
-    "poloha": "Teplice 417 41",
-    "datum": "138 x",
-    "popis": "Prodám úplně nový školní atlas světa-Prodáno\r\nHravý dějepis 7,pracovní sešit- nový,cena:120kc\r\nHravý přírodopis 7,pracovní sešit-nový,cena:150kc+ poštovné",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227564387/skolni-atlas-sveta-prirodopis-7-zemepis-7.php",
-    "obrazek": "https://www.bazos.cz/img/1t/387/227564387.jpg"
-  },
-  {
-    "id": "227563233",
-    "nazev": "Učebnice pro střední školy",
-    "cena": "Zdarma",
-    "poloha": "Kutná Hora 286 01",
-    "datum": "155 x",
-    "popis": "Prodám učebnice pro střední školy levně. Napište o co máte zájem a domluvíme se.",
-    "odkaz": "https://knihy.bazos.cz/inzerat/227563233/ucebnice-pro-stredni-skoly.php",
-    "obrazek": "https://www.bazos.cz/img/1t/233/227563233.jpg"
-  },
-  {
-    "id": "228061528",
-    "nazev": "Ryzen 5 2600 s vadou",
-    "cena": "Zdarma",
-    "poloha": "Třebíč 674 01",
-    "datum": "114 x",
-    "popis": "Daruji procesor ryzen 5 2600..chybi mu pin takze nejde dual channel ram ... treba ma nekdo jen jednu ram a nevadilo by mu to...pouze osobni predani a nenesu zodpovednost za pripadne problemy ..pred vytazenim z pc jsem na tom normalne hral hry",
-    "odkaz": "https://pc.bazos.cz/inzerat/228061528/ryzen-5-2600-s-vadou.php",
-    "obrazek": "https://www.bazos.cz/img/1t/528/228061528.jpg"
-  },
-  {
-    "id": "228041578",
-    "nazev": "Rozšiřovací karta 2x USB-A 2.0",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 330 27",
-    "datum": "81 x",
-    "popis": "Daruji za odvoz rozšiřovací kartu zn. MSI se dvěma porty USB A 2.0. Karta se připojuje ke dvěma USB headerům na základní desce, viz foto kabeláže. Poštou neposílám.",
-    "odkaz": "https://pc.bazos.cz/inzerat/228041578/rozsirovaci-karta-2x-usb-a-20.php",
-    "obrazek": "https://www.bazos.cz/img/1t/578/228041578.jpg"
-  },
-  {
-    "id": "228040931",
-    "nazev": "Závadná Gainward GeForce 9500GT 1024MB GDDR2",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 330 27",
-    "datum": "133 x",
-    "popis": "Daruji za odvoz pasivně chlazenou grafickou kartu Gainward GeForce 9500GT s 1024MB paměti GDDR2, připojení přes PCI-E, výstupy VGA, HDMI a DVI. Karta je funkční, ale obraz se začal v náhodných intervalech zbarvovat do tyrkysova, příčinu neumím odhali ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/228040931/zavadna-gainward-geforce-9500gt-1024mb-gddr2.php",
-    "obrazek": "https://www.bazos.cz/img/1t/931/228040931.jpg?t=1797892325"
   }
 ]
