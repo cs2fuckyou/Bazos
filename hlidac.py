@@ -61,7 +61,7 @@ def fetch_sub(sub):
 def posli_email(nove):
     user = os.environ["EMAIL_USER"]
     pwd = os.environ["EMAIL_PASS"]
-    host = os.environ.get("SMTP_HOST", "https://gmail.com").replace("https://", "").strip("/")
+    host = os.environ.get("SMTP_HOST", "smtp.seznam.cz").replace("https://", "").strip("/")
 
     msg = EmailMessage()
     msg["Subject"] = f"Bazoš ({len(nove)} nových): {nove[0]['nazev']} ({nove[0]['cena']})"
