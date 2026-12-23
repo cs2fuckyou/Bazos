@@ -1,9 +1,5 @@
-
-name: Bazoš Hlídač
-on:
-  schedule:
-    - cron: '*/10 * * * *'
-  workflow_dispatch:
+name: Bazos Hlidac
+on: [workflow_dispatch]
 
 permissions:
   contents: write
@@ -17,15 +13,13 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests beautifulsoup4
-      - name: Spustit hlídač
-        env:
+      - env:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
           EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
         run: python hlidac.py
-      - name: Uložit viděné inzeráty
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
+      - run: |
+          git config user.name "bot"
+          git config user.email "bot@github.com"
           git add seen.json
-          git diff --staged --quiet || (git commit -m "update seen" && git push)
+          git diff --staged --quiet || (git commit -m "seen" && git push)
