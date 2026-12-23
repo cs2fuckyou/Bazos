@@ -1,5 +1,535 @@
 [
   {
+    "id": "228087360",
+    "nazev": "Daruji turistické průvodce",
+    "cena": "Zdarma",
+    "poloha": "Karlovy Vary 360 04",
+    "datum": "19 x",
+    "popis": "Posílám balikovnou",
+    "odkaz": "https://knihy.bazos.cz/inzerat/228087360/daruji-turisticke-pruvodce.php",
+    "obrazek": "https://www.bazos.cz/img/1t/360/228087360.jpg"
+  },
+  {
+    "id": "228092885",
+    "nazev": "Rýžovar Zdarma",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 779 00",
+    "datum": "15 x",
+    "popis": "Rýžovar bez přívodniho kabelu ten lze běžně koupit na 3kolík.v elektru.Osobni předání nebo mohu zaslat za 300kč poštovné a balné!!!",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228092885/ryzovar-zdarma.php",
+    "obrazek": "https://www.bazos.cz/img/1t/885/228092885.jpg"
+  },
+  {
+    "id": "228092185",
+    "nazev": "Nefunkčný Philips sonicare HX684P na ND",
+    "cena": "Zdarma",
+    "poloha": "Brno 618 00",
+    "datum": "16 x",
+    "popis": "Mechanicky zničená vrchná časť kde je konektor na nástavec. Inak funguje, vrčí a mení režimy atp.. Na náhradné diely. Osobne zadarmo alebo za kód na poslanie (za dopravu).",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228092185/nefunkcny-philips-sonicare-hx684p-na-nd.php",
+    "obrazek": "https://www.bazos.cz/img/1t/185/228092185.jpg"
+  },
+  {
+    "id": "228089580",
+    "nazev": "Chladnička NORDline",
+    "cena": "Zdarma",
+    "poloha": "Přerov 750 02",
+    "datum": "34 x",
+    "popis": "Darujeme plně funkční chladničku s kapilárním chlazením. Je sice už stará, ale někomu se ještě může hodit. Výška 165. Šířka 56. Hloubka 56. V Přerově u Kauflandu na Želatovské ulici",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228089580/chladnicka-nordline.php",
+    "obrazek": "https://www.bazos.cz/img/1t/580/228089580.jpg"
+  },
+  {
+    "id": "228088542",
+    "nazev": "Malá lednice Liebherr",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 301 00",
+    "datum": "28 x",
+    "popis": "Starší malá lednice značky Liebherr s mrazicím prostorem. Lednice má známky používání odpovídající stáří, ale je plně funkční a mrazáček taky. Rozměry cca 50cm x 60cm na výšku cca 85cm.\r\n\r\nVhodná na chatu, chalupu, do dílny nebo garáže.\r\n\r\nPouze osob ...",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228088542/mala-lednice-liebherr.php",
+    "obrazek": "https://www.bazos.cz/img/1t/542/228088542.jpg"
+  },
+  {
+    "id": "228088399",
+    "nazev": "Daruji lednici",
+    "cena": "Zdarma",
+    "poloha": "Karviná 735 81",
+    "datum": "40 x",
+    "popis": "Plně funkční nechám za 2 krabičky cigaret",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228088399/daruji-lednici.php",
+    "obrazek": "https://www.bazos.cz/img/1t/399/228088399.jpg"
+  },
+  {
+    "id": "228088264",
+    "nazev": "Naslouchadla Phonak Charger BTE RIC",
+    "cena": "Zdarma",
+    "poloha": "Frýdek - Místek 738 01",
+    "datum": "23 x",
+    "popis": "Bezbateriová naslouchadla Phonak Charger BTE RIC.Kompletní vybavení včetně tablet na vysoušení.Naslouchadla nebyla používaná. Stáří dle přiloženého paragonu. Upřednostňuji osobní předání.PC: 15000 Kč .Cena dohodou.",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228088264/naslouchadla-phonak-charger-bte-ric.php",
+    "obrazek": "https://www.bazos.cz/img/1t/264/228088264.jpg"
+  },
+  {
+    "id": "228088111",
+    "nazev": "Chladicí vitrína “Pepsi”",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 301 00",
+    "datum": "29 x",
+    "popis": "Starší chladicí vitrína Pepsi. Lednice je funkční a chladí. Má prosklené dveře, vnitřní osvětlení a několik polic.\r\n\r\nStav odpovídá stáří, viz fotografie.\r\n\r\nPouze osobní odběr Plzeň a do konce roku 2026.",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228088111/chladici-vitrina-pepsi.php",
+    "obrazek": "https://www.bazos.cz/img/1t/111/228088111.jpg"
+  },
+  {
+    "id": "228087886",
+    "nazev": "Reproduktory Technika 2.1",
+    "cena": "Zdarma",
+    "poloha": "Brno venkov 664 04",
+    "datum": "33 x",
+    "popis": "Prodám reproduktorovou soustavu Technika TK21SK02 2.1 se subwooferem, dvěma reproduktory a kabelovým ovládáním hlasitosti. Připojení přes 3,5mm jack.\r\n\r\nJack trochu zlobí, je potřeba pootočit do vhodné polohy, aby hrál i třetí reproduktor, anebo přep ...",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228087886/reproduktory-technika-21.php",
+    "obrazek": "https://www.bazos.cz/img/1t/886/228087886.jpg?t=1798017614"
+  },
+  {
+    "id": "228087714",
+    "nazev": "Sporak Stalgast 380V",
+    "cena": "Zdarma",
+    "poloha": "Liberec 463 53",
+    "datum": "36 x",
+    "popis": "Nabizim sporak Staalgast 380V za odvoz. Trouba je funkcni z plotynek funguje pouze jedna.",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228087714/sporak-stalgast-380v.php",
+    "obrazek": "https://www.bazos.cz/img/1t/714/228087714.jpg"
+  },
+  {
+    "id": "228083001",
+    "nazev": "AEG Lavamat 1246EL",
+    "cena": "Zdarma",
+    "poloha": "Litoměřice 410 02",
+    "datum": "21 x",
+    "popis": "Mechanicky v pořádku ale odešla ŘJ. Kdyby někdo chtěl na díly nebo měl 1046 nebo 1246 tak dejte vědět a jedna bude funkční.",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228083001/aeg-lavamat-1246el.php",
+    "obrazek": "https://www.bazos.cz/img/1t/001/228083001.jpg"
+  },
+  {
+    "id": "228089631",
+    "nazev": "Prosim kdo daruje",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 783 91",
+    "datum": "39 x",
+    "popis": "Dobry den touto cestou bych chtel poprosit kdo by daroval nejaky lepsi notebok na strih videi,nejlepe aby to melo aspon ddr4ram aby jse dalo rozjet win 11,vim ze nechci zrovna malo ale spouste lidi jse to jen valy v supliku tak jesly jse najde hodny  ...",
+    "odkaz": "https://pc.bazos.cz/inzerat/228089631/prosim-kdo-daruje.php",
+    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
+  },
+  {
+    "id": "228088984",
+    "nazev": "daruji scaner HP  Scanjet 3800",
+    "cena": "Zdarma",
+    "poloha": "Prostějov 798 41",
+    "datum": "36 x",
+    "popis": "funkční, starý. Už nevyužiji.",
+    "odkaz": "https://pc.bazos.cz/inzerat/228088984/daruji-scaner-hp-scanjet-3800.php",
+    "obrazek": "https://www.bazos.cz/img/1t/984/228088984.jpg"
+  },
+  {
+    "id": "228092279",
+    "nazev": "Daruji za odvoz skříň",
+    "cena": "Zdarma",
+    "poloha": "Jihlava 586 01",
+    "datum": "13 x",
+    "popis": "Daruji skříň za odvoz.Je to v přízemí v garáži snadné naložení. \r\nOdvoz a naložení v obci Kamenice psč 588 23. Tel.604 171 964",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228092279/daruji-za-odvoz-skrin.php",
+    "obrazek": "https://www.bazos.cz/img/1t/279/228092279.jpg"
+  },
+  {
+    "id": "228092019",
+    "nazev": "Skřine, stul, židle",
+    "cena": "Zdarma",
+    "poloha": "Brno venkov 664 17",
+    "datum": "34 x",
+    "popis": "Prodam za odvoz skřin,stul židle",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228092019/skrine-stul-zidle.php",
+    "obrazek": "https://www.bazos.cz/img/1t/019/228092019.jpg"
+  },
+  {
+    "id": "228089082",
+    "nazev": "Konferenční stolek",
+    "cena": "Zdarma",
+    "poloha": "Pelhřimov 396 01",
+    "datum": "18 x",
+    "popis": "Za odvoz nechám konferenční stolek, kombinace sklo + kov. Humpolecko",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228089082/konferencni-stolek.php",
+    "obrazek": "https://www.bazos.cz/img/1t/082/228089082.jpg"
+  },
+  {
+    "id": "228088969",
+    "nazev": "Darují skleněný konferenční stolek za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Ústí nad Labem 400 01",
+    "datum": "24 x",
+    "popis": "Darují skleněný konferenční stolek za odvoz Ústí nad Labem vedle autosalonu Suzuki. Tak jak je na fotce.\nInzerát platný do smazání.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228088969/daruji-skleneny-konferencni-stolek-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/969/228088969.jpg"
+  },
+  {
+    "id": "228087835",
+    "nazev": "Dětská postýlka",
+    "cena": "Zdarma",
+    "poloha": "Zlín 766 01",
+    "datum": "22 x",
+    "popis": "Po třech dětech, plně funkční, jen je potřeba znovu zalepit ochrannou gumu. Včetně roštu a matrace. Nyní demontovaná, lehce složitelná",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228087835/detska-postylka.php",
+    "obrazek": "https://www.bazos.cz/img/1t/835/228087835.jpg"
+  },
+  {
+    "id": "228087799",
+    "nazev": "Matrace 140x200x12",
+    "cena": "Zdarma",
+    "poloha": "Blansko 678 01",
+    "datum": "86 x",
+    "popis": "Daruji za odvoz starší zachovalou matraci 140x200x12 s novým potahem.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228087799/matrace-140x200x12.php",
+    "obrazek": "https://www.bazos.cz/img/1t/799/228087799.jpg"
+  },
+  {
+    "id": "228087581",
+    "nazev": "Sedačka",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 785 01",
+    "datum": "22 x",
+    "popis": "přenechám starší sedačku-délka 180 cm,šířka 90 cm,výška 100 cm,nepotrhaná.Rozkládací část je demontovaná-byla již poškozená.Křesla jsou již pryč,k dispozici  k ní budou i \"bobky\" s úložným prostorem . Tel.725130170,Zdarma.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228087581/sedacka.php",
+    "obrazek": "https://www.bazos.cz/img/1t/581/228087581.jpg"
+  },
+  {
+    "id": "228084713",
+    "nazev": "Retro nábytek 60. léta",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 301 00",
+    "datum": "32 x",
+    "popis": "Retro obývací stěna 60. léta. Rozměry 125x45x196. Daruji za odvoz",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228084713/retro-nabytek-60-leta.php",
+    "obrazek": "https://www.bazos.cz/img/1t/713/228084713.jpg"
+  },
+  {
+    "id": "228084035",
+    "nazev": "Stanové matrace",
+    "cena": "Zdarma",
+    "poloha": "Písek 397 01",
+    "datum": "48 x",
+    "popis": "Daruji za odvoz tři vyřazené stanové matrace, používané pro spaní v podsadovém stanu na letním dětském táboře. Matrace jsou léta používané a jejich stav odpovídá stáří. Materiál je z tzv. mořské trávy, tzn. tvrdší a pevnější než molitan.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228084035/stanove-mateace.php",
+    "obrazek": "https://www.bazos.cz/img/1t/035/228084035.jpg"
+  },
+  {
+    "id": "228083686",
+    "nazev": "Vitrína/skříňka 95 x 35 x 56 cm",
+    "cena": "Zdarma",
+    "poloha": "Rychnov nad Kněžnou 517 43",
+    "datum": "24 x",
+    "popis": "Nabízím za odvoz vitrínu se skleněnými posuvnými dvířky.\n\nKorpus nese známky používání, ale je pevný a stabilní.\n\nVlastní odvoz nutný.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228083686/vitrinaskrinka-95-x-35-x-56-cm.php",
+    "obrazek": "https://www.bazos.cz/img/1t/686/228083686.jpg"
+  },
+  {
+    "id": "228082257",
+    "nazev": "Konferenční stůl",
+    "cena": "Zdarma",
+    "poloha": "Tachov 347 01",
+    "datum": "47 x",
+    "popis": "Daruji za odvoz stolek, na vrchní desce sklo. Vada dýhy na jedné noze viz foto.",
+    "odkaz": "https://nabytek.bazos.cz/inzerat/228082257/konferencni-stul.php",
+    "obrazek": "https://www.bazos.cz/img/1t/257/228082257.jpg?t=1798024239"
+  },
+  {
+    "id": "228092534",
+    "nazev": "4x Malta Heluz 25kg",
+    "cena": "Zdarma",
+    "poloha": "Jihlava 588 56",
+    "datum": "12 x",
+    "popis": "Daruji 4 pytle malty Heluz na tenkou spáru. 25kg, dnes se již prodává 20 kg za 250.\r\nUskladnění v suchu. K odběru u Mrákotína. Za odvoz.Ještě přidám komínovou maltu heluz asi 10kg",
+    "odkaz": "https://dum.bazos.cz/inzerat/228092534/malta-heluz-25kg.php",
+    "obrazek": "https://www.bazos.cz/img/1t/534/228092534.jpg"
+  },
+  {
+    "id": "228090423",
+    "nazev": "Daruji japonské panely",
+    "cena": "Zdarma",
+    "poloha": "Liberec 460 11",
+    "datum": "47 x",
+    "popis": "Daruji za odvoz japonské panely. Neposílám. Pouze vlastni odběr.\r\n\r\nRozměry viz foto.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228090423/daruji-japonske-panely.php",
+    "obrazek": "https://www.bazos.cz/img/1t/423/228090423.jpg?t=1798022401"
+  },
+  {
+    "id": "228088055",
+    "nazev": "Křovinořez na opravu.",
+    "cena": "Zdarma",
+    "poloha": "Svitavy 571 01",
+    "datum": "20 x",
+    "popis": "Přenechám křovinořez na opravu nebo ND. S pomocí startovacího spreje zabublá, ale nechce semi s tím už piplat :) Přenechám třeba za čokoládu pro dceru.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228088055/krovinorez-na-opravu.php",
+    "obrazek": "https://www.bazos.cz/img/1t/055/228088055.jpg"
+  },
+  {
+    "id": "228084997",
+    "nazev": "Pistol na tmel",
+    "cena": "Zdarma",
+    "poloha": "Tachov 347 01",
+    "datum": "18 x",
+    "popis": "Daruji pistol na tmel nebo lepidlo. Je možné i poslat.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228084997/pistol-na-tmel.php",
+    "obrazek": "https://www.bazos.cz/img/1t/997/228084997.jpg"
+  },
+  {
+    "id": "228084151",
+    "nazev": "Beton a cihly",
+    "cena": "Zdarma",
+    "poloha": "Prostějov 796 01",
+    "datum": "106 x",
+    "popis": "Daruji za odvoz kusy betonu do základů a cihly.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228084151/beton-a-kameny.php",
+    "obrazek": "https://www.bazos.cz/img/1t/151/228084151.jpg"
+  },
+  {
+    "id": "228083780",
+    "nazev": "Daruji Staré poctivé palené střešní tašky.",
+    "cena": "Zdarma",
+    "poloha": "Jičín 508 01",
+    "datum": "36 x",
+    "popis": "Daruji za odvoz.  Staré poctivé palené střešní tašky. Třeba do zakladů, nebo zasypání nějaké díry.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228083780/daruji-stare-poctive-palene-stresni-tasky.php",
+    "obrazek": "https://www.bazos.cz/img/1t/780/228083780.jpg"
+  },
+  {
+    "id": "228083042",
+    "nazev": "Hlína za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Prostějov 798 14",
+    "datum": "18 x",
+    "popis": "Daruji za odvoz pěknou hlínu z pole. Nakládku a dopravu jsem schopen zajistit, ale musíte to zaplatit. Olšany u Prostějova.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228083042/hlina-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/042/228083042.jpg"
+  },
+  {
+    "id": "228083025",
+    "nazev": "Cihly - půlky - za odvoz",
+    "cena": "Zdarma",
+    "poloha": "Olomouc 779 00",
+    "datum": "20 x",
+    "popis": "Daruji za odvoz tři palety půlek, paleta cca 0,5 M3. Naložím destou, pomohu zajistit dopravu.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228083025/cihly-pulky-za-odvoz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/025/228083025.jpg"
+  },
+  {
+    "id": "228081930",
+    "nazev": "Škváraky beton",
+    "cena": "Zdarma",
+    "poloha": "Rychnov nad Kněžnou 517 71",
+    "datum": "37 x",
+    "popis": "Daruji za odvoz cca 30 ks",
+    "odkaz": "https://dum.bazos.cz/inzerat/228081930/skvaraky-beton.php",
+    "obrazek": "https://www.bazos.cz/img/1t/930/228081930.jpg"
+  },
+  {
+    "id": "228081662",
+    "nazev": "betonové patky, roury . celkem 8ks",
+    "cena": "Zdarma",
+    "poloha": "Uherské Hradiště 687 03",
+    "datum": "29 x",
+    "popis": "Za odvoz daruji staré betonové patky z vinohradu. Je tam myslím 6 ks, 4 mají i tenkou kovovou tyč/sloupek, který je možno uřezat flexou (vhodné do základů domu atd). Plus několik kusů různých betonových rour. Případně i různé betonové dlaždice, pokud ...",
+    "odkaz": "https://dum.bazos.cz/inzerat/228081662/kovove-sloupky-s-betonovou-patkou-cca-10ks.php",
+    "obrazek": "https://www.bazos.cz/img/1t/662/228081662.jpg"
+  },
+  {
+    "id": "228081469",
+    "nazev": "Zemina / hlína na dorovnání",
+    "cena": "Zdarma",
+    "poloha": "Kutná Hora 284 01",
+    "datum": "16 x",
+    "popis": "Daruji zeminu, idealni jako podkladni vrstva - dobre hutnitelna. Nakládku a příp. odvoz zařídím. Kutná Hora.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228081469/zemina-hlina-na-dorovnani.php",
+    "obrazek": "https://www.bazos.cz/img/1t/469/228081469.jpg"
+  },
+  {
+    "id": "228080437",
+    "nazev": "Miako vložky levně",
+    "cena": "Zdarma",
+    "poloha": "Hradec Králové 503 44",
+    "datum": "20 x",
+    "popis": "Prodám miako vložky 19-50 /12ks. 8-50 /6ks, 62.5x19/2ks",
+    "odkaz": "https://dum.bazos.cz/inzerat/228080437/miami-vlozky.php",
+    "obrazek": "https://www.bazos.cz/img/1t/437/228080437.jpg"
+  },
+  {
+    "id": "228092635",
+    "nazev": "Koloběžka zdarma",
+    "cena": "Zdarma",
+    "poloha": "České Budějovice 373 12",
+    "datum": "8 x",
+    "popis": "Nabízím za odvoz plně funkční koloběžku. Možno nastavit výšku řídítek, koloběžku lze složit. Stav viz foto",
+    "odkaz": "https://deti.bazos.cz/inzerat/228092635/kolobezka-zdarma.php",
+    "obrazek": "https://www.bazos.cz/img/1t/635/228092635.jpg"
+  },
+  {
+    "id": "228092163",
+    "nazev": "Daruji podsedak medvěd pr.70cm",
+    "cena": "Zdarma",
+    "poloha": "Zlín 760 01",
+    "datum": "10 x",
+    "popis": "Daruji podsedak, chlupatý, bílý, teplý, ve tvaru medvěda, průměr cca 70cm, vyplň jako u polštářů, hypoalergenní, zakoupeno v Britexu, vyplň doplněna a vyměněna, kdo by měl zájem jen o obal, vyplň klidně vyhodím. Osobní odběr Zlín nebo za kód Balikovn ...",
+    "odkaz": "https://deti.bazos.cz/inzerat/228092163/daruji-podsedak-medved-pr70cm.php",
+    "obrazek": "https://www.bazos.cz/img/1t/163/228092163.jpg"
+  },
+  {
+    "id": "228088899",
+    "nazev": "Zdarma - Dětská hrazdička",
+    "cena": "Zdarma",
+    "poloha": "Přerov 751 24",
+    "datum": "19 x",
+    "popis": "Daruji vyrobenou dřevěnou drazdičku. \r\n\r\nPřerov (po dohodě Olomouc)",
+    "odkaz": "https://deti.bazos.cz/inzerat/228088899/zdarma-detska-hrazdicka.php",
+    "obrazek": "https://www.bazos.cz/img/1t/899/228088899.jpg"
+  },
+  {
+    "id": "228088781",
+    "nazev": "Dětská lyžařská rukavice Ziener Aqua Shield",
+    "cena": "Zdarma",
+    "poloha": "Blansko 679 05",
+    "datum": "16 x",
+    "popis": "Nechám zdarma za kód k balikovne/zasilkovne\r\n\r\nZtratila se druhá a je mi líto tu jednu vyhodit, stály přes 700 Kč, Decathlon.\r\nTop stav, dcera měla na sobě párkrát\r\nVel 80cm, nosila mezi 2-3 rokem",
+    "odkaz": "https://deti.bazos.cz/inzerat/228088781/detske-lyzarske-rukavice-ziener-aqua-shield.php",
+    "obrazek": "https://www.bazos.cz/img/1t/781/228088781.jpg"
+  },
+  {
+    "id": "228080461",
+    "nazev": "Hnízdečko na miminko",
+    "cena": "Zdarma",
+    "poloha": "Brno 612 00",
+    "datum": "20 x",
+    "popis": "Značka Scarlett, bavlněné, použité na 1 dítě. Barva bíla a šedá s hvězdičkami. Šňůrkou všitou po obvodu se stáhne do tvaru hnízda.\r\nOsobní odběr Brno-Královo Pole",
+    "odkaz": "https://deti.bazos.cz/inzerat/228080461/hnizdecko-na-miminko.php",
+    "obrazek": "https://www.bazos.cz/img/1t/461/228080461.jpg"
+  },
+  {
+    "id": "228084172",
+    "nazev": "Daruji za odvoz – eliptický trenažér Kettler AXOS Nova P",
+    "cena": "Zdarma",
+    "poloha": "Kutná Hora 284 01",
+    "datum": "79 x",
+    "popis": "Daruji za odvoz – eliptický trenažér Kettler AXOS Nova P\r\n\r\nDomácí eliptický trenažér s magnetickým brzdným systémem, elektronicky regulovanou zátěží v 16 stupních a 12 přednastavenými tréninkovými programy. Podsvícený LCD displej zobrazuje čas, rych ...",
+    "odkaz": "https://sport.bazos.cz/inzerat/228084172/daruji-za-odvoz-elipticky-trenazer-kettler-axos-nova-p.php",
+    "obrazek": "https://www.bazos.cz/img/1t/172/228084172.jpg"
+  },
+  {
+    "id": "228083660",
+    "nazev": "padla dřevěná 2 ks",
+    "cena": "Zdarma",
+    "poloha": "Prostějov 796 01",
+    "datum": "27 x",
+    "popis": "pádla dřevo viz foto cena 1000kč",
+    "odkaz": "https://sport.bazos.cz/inzerat/228083660/padla-drevena-2-ks.php",
+    "obrazek": "https://www.bazos.cz/img/1t/660/228083660.jpg"
+  },
+  {
+    "id": "228090567",
+    "nazev": "Letní pneu 225/40 r18",
+    "cena": "Zdarma",
+    "poloha": "České Budějovice 375 01",
+    "datum": "17 x",
+    "popis": "Prodám letní pneu Goodyear Eagle F1 o rozměru 225/40 r18. Vzorek 3-3,5mm. Pneu mají ochranou hranu, která je na třech kolech trochu vzatá o obrubník viz foto. Dot 4620. Zdarma. Třeba někomu pomůžou.",
+    "odkaz": "https://auto.bazos.cz/inzerat/228090567/letni-pneu-22540-r18.php",
+    "obrazek": "https://www.bazos.cz/img/1t/567/228090567.jpg"
+  },
+  {
+    "id": "228089493",
+    "nazev": "Dily passat b5",
+    "cena": "Zdarma",
+    "poloha": "Trutnov 544 01",
+    "datum": "13 x",
+    "popis": "Pro bližší info pište sms nebo na e-mail",
+    "odkaz": "https://auto.bazos.cz/inzerat/228089493/dily-passat-b5.php",
+    "obrazek": "https://www.bazos.cz/img/1t/493/228089493.jpg"
+  },
+  {
+    "id": "228086075",
+    "nazev": "165/70R13 Uniroyal Rallye680 letní 4ks",
+    "cena": "Zdarma",
+    "poloha": "Náchod 549 63",
+    "datum": "19 x",
+    "popis": "DOT12/03 vzorek cca 3mm.",
+    "odkaz": "https://auto.bazos.cz/inzerat/228086075/16570r13-uniroyal-rallye680-letni-4ks.php",
+    "obrazek": "https://www.bazos.cz/img/1t/075/228086075.jpg"
+  },
+  {
+    "id": "228083675",
+    "nazev": "Felicia",
+    "cena": "Zdarma",
+    "poloha": "Klatovy 339 01",
+    "datum": "33 x",
+    "popis": "Nové boční blinkry asi na Felicii.",
+    "odkaz": "https://auto.bazos.cz/inzerat/228083675/felicia.php",
+    "obrazek": "https://www.bazos.cz/img/1t/675/228083675.jpg?t=1798021000"
+  },
+  {
+    "id": "228081084",
+    "nazev": "Plechové kola,  5J × 14, 5×100 a středová díra 57,1 mm",
+    "cena": "Zdarma",
+    "poloha": "Nový Jičín 742 35",
+    "datum": "32 x",
+    "popis": "Za odvoz nechám plecháče na škodu fabii, mám pouze 3, 4 kopnutý byl vyhozen. Pište sms, email.",
+    "odkaz": "https://auto.bazos.cz/inzerat/228081084/kola-fabia.php",
+    "obrazek": "https://www.bazos.cz/img/1t/084/228081084.jpg"
+  },
+  {
+    "id": "228081082",
+    "nazev": "Plechové disky, 4.5J × 13 H2 ET38, 4x100",
+    "cena": "Zdarma",
+    "poloha": "Nový Jičín 742 35",
+    "datum": "39 x",
+    "popis": "Nechám plecháče zadarmo, 4x100, škoda felicia. Jeden koplý, ale není to nic co kladivo neopraví. Osobní odběr nejlépe. Možno se setkat v Hranicích na Moravě. \n\nPište SMS",
+    "odkaz": "https://auto.bazos.cz/inzerat/228081082/kola-felicia.php",
+    "obrazek": "https://www.bazos.cz/img/1t/082/228081082.jpg?t=1798007561"
+  },
+  {
+    "id": "228090324",
+    "nazev": "Ites Tatra 613 krémově bílá",
+    "cena": "Zdarma",
+    "poloha": "Karviná 735 81",
+    "datum": "33 x",
+    "popis": "Prodám nebo vyměním tatru 613 krémově bílou . Chybí pohon, ovladač, přední sklo a boční sklíčka . Vyměním za časopisy s díly na škodu 130rs 1:8 od čísla 56 až do konce",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228090324/ites-tatra-613-kremove-bila.php",
+    "obrazek": "https://www.bazos.cz/img/1t/324/228090324.jpg"
+  },
+  {
+    "id": "228087218",
+    "nazev": "Odvoz dřeva",
+    "cena": "Zdarma",
+    "poloha": "Brno 621 00",
+    "datum": "30 x",
+    "popis": "Nabízím odvoz dřeva zadarmo.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228087218/odvoz-dreva.php",
+    "obrazek": "https://www.bazos.cz/img/1t/218/228087218.jpg"
+  },
+  {
+    "id": "228082500",
+    "nazev": "HASIČI - samolepka na SPZ",
+    "cena": "Zdarma",
+    "poloha": "Uherské Hradiště 686 05",
+    "datum": "21 x",
+    "popis": "Nabízím 3ks polepů na rámeček SPZ. Zdarma! Za cenu dopravy popř. osobko.",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228082500/hasici-samolepka-na-spz.php",
+    "obrazek": "https://www.bazos.cz/img/1t/500/228082500.jpg"
+  },
+  {
+    "id": "228080738",
+    "nazev": "Sada salátových mís",
+    "cena": "Zdarma",
+    "poloha": "Jablonec nad Nisou 466 01",
+    "datum": "15 x",
+    "popis": "Vyměním za velkou 2l aviváž \r\nSada salátových mís Greentainer s víkem, 12dílná plastová mísa, stohovatelné mísy s víkem \r\nKaždá mísa má své víko, ta největší má bohužel prasklé víko (viz. poslední 2 fotky)\r\nBarva bílo šedo černé \r\nNové nepoužité!\r\nNe ...",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228080738/sada-salatovych-mis.php",
+    "obrazek": "https://www.bazos.cz/img/1t/738/228080738.jpg"
+  },
+  {
     "id": "228080087",
     "nazev": "2x skříň plus 2 závěsné",
     "cena": "Zdarma",
@@ -468,535 +998,5 @@
     "popis": "Daruji za odvoz pasivně chlazenou grafickou kartu Gainward GeForce 9500GT s 1024MB paměti GDDR2, připojení přes PCI-E, výstupy VGA, HDMI a DVI. Karta je funkční, ale obraz se začal v náhodných intervalech zbarvovat do tyrkysova, příčinu neumím odhali ...",
     "odkaz": "https://pc.bazos.cz/inzerat/228040931/zavadna-gainward-geforce-9500gt-1024mb-gddr2.php",
     "obrazek": "https://www.bazos.cz/img/1t/931/228040931.jpg?t=1797892325"
-  },
-  {
-    "id": "228038230",
-    "nazev": "Acer TravelMate 662LCi (muzejni kousek)",
-    "cena": "Zdarma",
-    "poloha": "Brno venkov 664 55",
-    "datum": "121 x",
-    "popis": "Nabizim zdarma ntb Acer TravelMate 662LCi. Stale plne funkcni - nabootovali winxp a jel autocad.\r\nStav aku neznamy.\r\nKonfigurace Pentium M 1,5GHz, 512MB DDR1. DVD stav neznamy. Neni perfektni, viz foto.\r\n\r\nBez PATA disku, nechal jsem si data.\r\n\r\nPoku ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/228038230/acer-travelmate-662lci-muzejni-kousek.php",
-    "obrazek": "https://www.bazos.cz/img/1t/230/228038230.jpg"
-  },
-  {
-    "id": "228025511",
-    "nazev": "Repotec RP-3200R",
-    "cena": "Zdarma",
-    "poloha": "Olomouc 779 00",
-    "datum": "88 x",
-    "popis": "Daruji Repotec RP-3200R\r\n\r\nFUNKČÍ\r\n\r\nOsobní předání možné po dohodě v Olomouci nebo Rožnově pod Radhoštěm.",
-    "odkaz": "https://pc.bazos.cz/inzerat/228025511/repotec-rp-3200r.php",
-    "obrazek": "https://www.bazos.cz/img/1t/511/228025511.jpg"
-  },
-  {
-    "id": "228025465",
-    "nazev": "Repotec RP-1624WK",
-    "cena": "Zdarma",
-    "poloha": "Olomouc 779 00",
-    "datum": "78 x",
-    "popis": "Daruji Repotec RP-1624WK\r\n\r\nFUNKČÍ\r\n\r\nOsobní předání možné po dohodě v Olomouci nebo v Rožnově pod Radhoštěm.",
-    "odkaz": "https://pc.bazos.cz/inzerat/228025465/repotec-rp-1624wk.php",
-    "obrazek": "https://www.bazos.cz/img/1t/465/228025465.jpg"
-  },
-  {
-    "id": "228007708",
-    "nazev": "Daruji několik USB na USB-C/Micro USB kabelů",
-    "cena": "Zdarma",
-    "poloha": "Vsetín 757 01",
-    "datum": "77 x",
-    "popis": "Dobrý den,\ndaruji několik USB na USB-C/Micro USB kabelů. Jen za poštovné.",
-    "odkaz": "https://pc.bazos.cz/inzerat/228007708/daruji-nekolik-usb-na-usb-c-kabelu.php",
-    "obrazek": "https://www.bazos.cz/img/1t/708/228007708.jpg"
-  },
-  {
-    "id": "227976408",
-    "nazev": "Hry",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 326 00",
-    "datum": "83 x",
-    "popis": "Fc 26-700kč\r\nFc 24-450kč\r\nFIFA 23-300kč\r\nMariokart deluxe-550kč\r\nZelda-1000kč",
-    "odkaz": "https://pc.bazos.cz/inzerat/227976408/hry.php",
-    "obrazek": "https://www.bazos.cz/img/1t/408/227976408.jpg"
-  },
-  {
-    "id": "227960031",
-    "nazev": "Samsung 990 EVO Plus 1TB-záruka 60 měsíců DATART",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Labem 400 01",
-    "datum": "296 x",
-    "popis": "Tento disk se prodává v Datartu za 5500.-\r\n\r\nNabízím vám ho za 3970.- 60měsíců záruka,účtenka Datart-viz foto\r\n\r\npoštovné a balné zdarma",
-    "odkaz": "https://pc.bazos.cz/inzerat/227960031/samsung-990-evo-plus-1tb-zaruka-60-mesicu-datart.php",
-    "obrazek": "https://www.bazos.cz/img/1t/031/227960031.jpg"
-  },
-  {
-    "id": "227949744",
-    "nazev": "Canon PIXMA MG2450 – tiskárna, skener, kopírka (za čokoládu",
-    "cena": "Zdarma",
-    "poloha": "Havlíčkův Brod 582 82",
-    "datum": "138 x",
-    "popis": "Dám multifunkční inkoustovou tiskárnu Canon PIXMA MG2450 do dobrých rukou. Tisk, skenování i kopírování, připojuje se přes USB (bez Wi-Fi). Už ji nepotřebuji, tak ať posloží někomu jinému.\r\n\r\nPozor: původní cartridge jsou zaschlé, bude potřeba koupit ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/227949744/canon-pixma-mg2450-tiskarna-skener-kopirka-za-cokoladu.php",
-    "obrazek": "https://www.bazos.cz/img/1t/744/227949744.jpg"
-  },
-  {
-    "id": "227933803",
-    "nazev": "WiFi router - zdarma",
-    "cena": "Zdarma",
-    "poloha": "Kroměříž 767 01",
-    "datum": "125 x",
-    "popis": "TP-Link 300 Mbps model TL-WR841N. Cena za dovoz",
-    "odkaz": "https://pc.bazos.cz/inzerat/227933803/wifi-router.php",
-    "obrazek": "https://www.bazos.cz/img/1t/803/227933803.jpg?t=1797668859"
-  },
-  {
-    "id": "227922028",
-    "nazev": "NUC-Intel Skull Canyon 6i7KYK-VÝKONNÝ-CORE i7-6770HQ",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Labem 400 01",
-    "datum": "392 x",
-    "popis": "Intel NUC Skull Canyon 6i7KYK-VÝKONNÝ-INTEL CORE i7-6770HQ(4/8-smi jádro/10-45W) RARITA !!!\r\n\r\n+++ NEJVÝKONĚJŠÍ-NEJMENŠÍ-NEJVYBAVENĚJŠÍ MINIPC NUC SVÉ DOBY\r\n\r\n+++ má 2x RYCHLÝ slot M.2 PCIe SSD-NVMe s MOŽNOSTí RAID 0,1 !!!\r\n\r\n+++ LZE PŘIPOJIT EXTERNÍ ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/227922028/nuc-intel-skull-canyon-6i7kyk-vykonny-core-i7-6770hq.php",
-    "obrazek": "https://www.bazos.cz/img/1t/028/227922028.jpg"
-  },
-  {
-    "id": "227887221",
-    "nazev": "Hry na ps4",
-    "cena": "Zdarma",
-    "poloha": "Karviná 734 01",
-    "datum": "182 x",
-    "popis": "Zdravím, prodávám hry na ps4\r\nDetroit become human- prodáno\r\nBatman Arkham Knight 200-\r\nGod of war 2018 300-\r\nGod od war ragnarok 450-\r\nUncharted lost legacy 200-\r\nUncharted a thiefs end 300-\r\nUncharted the Nathan collection obsahuje 1-2-3 díl 350-\r\n ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/227887221/hry-na-ps4.php",
-    "obrazek": "https://www.bazos.cz/img/1t/221/227887221.jpg?t=1797540436"
-  },
-  {
-    "id": "227878876",
-    "nazev": "Monitor k PC",
-    "cena": "Zdarma",
-    "poloha": "Semily 511 01",
-    "datum": "115 x",
-    "popis": "Daruji monitor k PC zn Philips  200,- Kč",
-    "odkaz": "https://pc.bazos.cz/inzerat/227878876/monitor-k-pc.php",
-    "obrazek": "https://www.bazos.cz/img/1t/876/227878876.jpg?t=1797966509"
-  },
-  {
-    "id": "227851688",
-    "nazev": "Elegantní taška po NB Compaq Armada :)",
-    "cena": "Zdarma",
-    "poloha": "Plzeň-jih 336 01",
-    "datum": "137 x",
-    "popis": "já používala jako praktickou spisovku na listiny. Je na zip, úplně rozložíte. V pořádku, pouze na jednom rohu je ošouplý roh, opravíte si snadno fixem nebo barvou na kůži.\r\nProsím pouze volejte, nebo pište na email. Děkuji.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227851688/taska-po-nb-compaq-armada.php",
-    "obrazek": "https://www.bazos.cz/img/1t/688/227851688.jpg?t=1797451791"
-  },
-  {
-    "id": "227842220",
-    "nazev": "MSI Optix G273QF",
-    "cena": "Zdarma",
-    "poloha": "Brno 612 00",
-    "datum": "306 x",
-    "popis": "Daruji monitor MSI Optix na náhradní díly. Panel je nenávratně poškozen, ale elektronika je plně funkční. Jsem v procesu stěhování a už tak naprasklý panel dostal ránu. Pro více info pište/volejte.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227842220/msi-optix-g273qf.php",
-    "obrazek": "https://www.bazos.cz/img/1t/220/227842220.jpg?t=1797440099"
-  },
-  {
-    "id": "227799669",
-    "nazev": "Monitor Acer P223W (vysvícený)",
-    "cena": "Zdarma",
-    "poloha": "Zlín 760 01",
-    "datum": "215 x",
-    "popis": "Monitor Acer P223W je vysvícený, ale např. k serveru použitelný, proto za odvoz popř. poštovné.\r\nK monitoru je napájecí kabel, DVI kabel a VGA kabel.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227799669/monitor-acer-p223w-vysviceny.php",
-    "obrazek": "https://www.bazos.cz/img/1t/669/227799669.jpg?t=1797413563"
-  },
-  {
-    "id": "227784376",
-    "nazev": "Dokovací stanice Dell K09A zdarma",
-    "cena": "Zdarma",
-    "poloha": "Zlín 760 05",
-    "datum": "181 x",
-    "popis": "Daruji dokovací stanici Dell K09A (E-Port Plus) – zdarma za odvoz\r\n\r\nDaruji plně funkční originální dokovací stanici Dell K09A (E-Port Plus / PR02X) pro starší notebooky Dell Latitude (řady E4xxx, E5xxx, E6xxx) a Dell Precision, pro kterou již nemám  ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/227784376/dokovaci-stanice-dell-k09a-zdarma.php",
-    "obrazek": "https://www.bazos.cz/img/1t/376/227784376.jpg?t=1797327911"
-  },
-  {
-    "id": "227766563",
-    "nazev": "Canon TS705a za odvoz",
-    "cena": "Zdarma",
-    "poloha": "Brno 635 00",
-    "datum": "244 x",
-    "popis": "Dobrý den,\r\nnabízím za odvoz tiskárnu Canon TS705a. Tiskárnu jsem delší dobu nepoužil, takže některé barevné výstupy byly chybné - třeba si to někdo opraví.\r\nUvnitř jsou ještě barvy.\r\n\r\nKontakt prosím mailem.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227766563/canon-ts705a-za-odvoz.php",
-    "obrazek": "https://www.bazos.cz/img/1t/563/227766563.jpg?t=1797296585"
-  },
-  {
-    "id": "227762382",
-    "nazev": "DVD a DVD-RW IDE",
-    "cena": "Zdarma",
-    "poloha": "Svitavy 568 02",
-    "datum": "261 x",
-    "popis": "Daruji",
-    "odkaz": "https://pc.bazos.cz/inzerat/227762382/dvd-a-dvd-rw-ide.php",
-    "obrazek": "https://www.bazos.cz/img/1t/382/227762382.jpg"
-  },
-  {
-    "id": "227751338",
-    "nazev": "Napájecí kabel(americký)",
-    "cena": "Zdarma",
-    "poloha": "Mladá Boleslav 294 31",
-    "datum": "154 x",
-    "popis": "prodám americký napájecí kabel nemám pro něj využití. Za odvoz.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227751338/napajeci-kabelamericky.php",
-    "obrazek": "https://www.bazos.cz/img/1t/338/227751338.jpg"
-  },
-  {
-    "id": "227745784",
-    "nazev": "Daruji ZDARMA za odvoz A3 tiskárnu KONICA MINOLTA C220",
-    "cena": "Zdarma",
-    "poloha": "Nymburk 289 22",
-    "datum": "473 x",
-    "popis": "Daruji ZDARMA za odvoz A3 tiskárnu KONICA MINOLTA bizhub C220. Po zapnutí spodní zásobník se snaží odebrat papír a zmuchlá ho. Opravu již neřeším a nabízím někomu šikovnému na opravu nebo na náhradní díly.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227745784/daruji-za-odvoz-a3-tiskarnu-konica-minolta-bizhub-c220.php",
-    "obrazek": "https://www.bazos.cz/img/1t/784/227745784.jpg?t=1797248334"
-  },
-  {
-    "id": "227745443",
-    "nazev": "Daruji multifunkční tiskárnu HP OfficeJet Pro 8610",
-    "cena": "Zdarma",
-    "poloha": "Hradec Králové 503 02",
-    "datum": "201 x",
-    "popis": "Nabízím použitou, ale funkční tiskárnu za ODVOZ. Pouze osobní předání v HK.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227745443/prodam-multifunkcni-tiskarnu-hp-officejet-pro-8610.php",
-    "obrazek": "https://www.bazos.cz/img/1t/443/227745443.jpg?t=1797590829"
-  },
-  {
-    "id": "227695143",
-    "nazev": "Základní deska MSI 970A-G43",
-    "cena": "Zdarma",
-    "poloha": "Hodonín 696 21",
-    "datum": "267 x",
-    "popis": "Daruji základní desku MSI 970A-G43.",
-    "odkaz": "https://pc.bazos.cz/inzerat/227695143/zakladni-deska-msi-970a-g43.php",
-    "obrazek": "https://www.bazos.cz/img/1t/143/227695143.jpg"
-  },
-  {
-    "id": "227666661",
-    "nazev": "Hry",
-    "cena": "Zdarma",
-    "poloha": "Kolín 280 02",
-    "datum": "224 x",
-    "popis": "Prodám jako celek 15'her,cenu nabídněte. Děkuji",
-    "odkaz": "https://pc.bazos.cz/inzerat/227666661/hry.php",
-    "obrazek": "https://www.bazos.cz/img/1t/661/227666661.jpg?t=1797092543"
-  },
-  {
-    "id": "227664373",
-    "nazev": "Watch Dogs 2 sběratelsky kus",
-    "cena": "Zdarma",
-    "poloha": "Opava 746 01",
-    "datum": "204 x",
-    "popis": "KOD BYL JIŽ POUŽIT TUDIŽ JE NEFUNKNČNÍ.\nDaruji tento nepoškozený herní obal ze hry watch dogs 2.\nObsahuje 4 disky hry watch dogs + návod a slouží jako sběratelský kousek.\nJestli máte zajem tak mě nevahejte kontaktovat.\nOsobní předaní Opava nebo pošlu ...",
-    "odkaz": "https://pc.bazos.cz/inzerat/227664373/watch-dogs-2-sberatelsky-kus.php",
-    "obrazek": "https://www.bazos.cz/img/1t/373/227664373.jpg"
-  },
-  {
-    "id": "228064264",
-    "nazev": "Motorola moto g75 5g",
-    "cena": "Zdarma",
-    "poloha": "Náchod 550 01",
-    "datum": "69 x",
-    "popis": "📱 Motorola Moto G75 5G – TOP STAV, KOMPLETNÍ BALENÍ\r\n\r\nProdám mobilní telefon Motorola Moto G75 5G.\r\n\r\n✅ Telefon plně funkční\r\n✅ Pěkný stav\r\n✅ Originální krabička\r\n✅ Telefon zapnutý a připravený k používání\r\n✅ záruka \r\n\r\nVhodný na každodenní používán ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/228064264/motorola-moto-g75-5g.php",
-    "obrazek": "https://www.bazos.cz/img/1t/264/228064264.jpg"
-  },
-  {
-    "id": "228017990",
-    "nazev": "Quad lock kryt pro iphone 12 pro max",
-    "cena": "Zdarma",
-    "poloha": "Hodonín 696 17",
-    "datum": "43 x",
-    "popis": "Naprosto funkční a nepoškozený.\r\nNabízím za poštovné.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/228017990/quad-lock-kryt-pro-iphone-12-pro-max.php",
-    "obrazek": "https://www.bazos.cz/img/1t/990/228017990.jpg"
-  },
-  {
-    "id": "227861986",
-    "nazev": "Apple watch 7",
-    "cena": "Zdarma",
-    "poloha": "Tábor 391 65",
-    "datum": "170 x",
-    "popis": "Daruji krabičku, pásky a fólie na sklo pro apple watch 7.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227861986/apple-watch-7.php",
-    "obrazek": "https://www.bazos.cz/img/1t/986/227861986.jpg"
-  },
-  {
-    "id": "227804545",
-    "nazev": "Kryty a sklo na iPhone 12",
-    "cena": "Zdarma",
-    "poloha": "Pardubice 530 09",
-    "datum": "69 x",
-    "popis": "Nabízím za poštovné nevyužité dva TPU kryty a jedno ochranné sklo pro iPhone 12. Jeden kryt (uprostřed na foto) byl chvíli používán.\r\nZa poštovné nebo osobně v Pardubicích.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227804545/kryty-a-sklo-na-iphone-12.php",
-    "obrazek": "https://www.bazos.cz/img/1t/545/227804545.jpg"
-  },
-  {
-    "id": "227489570",
-    "nazev": "Prodám iPhone Duo 256 GB - možnost odpočtu",
-    "cena": "Zdarma",
-    "poloha": "Brno 602 00",
-    "datum": "415 x",
-    "popis": "Přenechám objednávku iPhone Duo, k vyzvednutí od 23. 12. 2026 v následujících barvách:\r\niPhone Duo 256 GB, bílý (bílá) - změna fakturačních údajů možná - 54 000 Kč\r\niPhone Duo 256 GB, modrý (modrá) - změna fakturačních údajů možná - 54 000 Kč\r\niPhone ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227489570/prodam-iphone-duo-256-gb-moznost-odpoctu.php",
-    "obrazek": "https://www.bazos.cz/img/1t/570/227489570.jpg?t=1797983282"
-  },
-  {
-    "id": "227740424",
-    "nazev": "Silikonové pouzdro Sony Xperia M2",
-    "cena": "Zdarma",
-    "poloha": "Břeclav 693 01",
-    "datum": "50 x",
-    "popis": "Přenechám černé nové/nepoužité silikonové pouzdro pro mobilní telefon Sony Xperia M2 / M2 dual.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227740424/Silikonove-pouzdro-Sony-Xperia-M2.php",
-    "obrazek": "https://www.bazos.cz/img/1t/424/227740424.jpg"
-  },
-  {
-    "id": "227740417",
-    "nazev": "Ochranné sklo Elephone P9000 Lite",
-    "cena": "Zdarma",
-    "poloha": "Břeclav 693 01",
-    "datum": "53 x",
-    "popis": "Přenechám nové/nerozbalené ochranné sklo na Elephone P9000 Lite.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227740417/Ochranne-sklo-Elephone-P9000-Lite.php",
-    "obrazek": "https://www.bazos.cz/img/1t/417/227740417.jpg"
-  },
-  {
-    "id": "227705287",
-    "nazev": "iPhone Duo 256 GB Bílý",
-    "cena": "Zdarma",
-    "poloha": "Brno 602 00",
-    "datum": "212 x",
-    "popis": "Přenechám rezervaci na iPhone Duo k vyzvednutí v Brně na náměstí Svobody v prodejně iWant, prodloužen datum do 17.12.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227705287/iphone-duo-256-gb-bily.php",
-    "obrazek": "https://www.bazos.cz/obrazky/empty.gif"
-  },
-  {
-    "id": "227657801",
-    "nazev": "Apple iPhone DUO – přenechám rezervaci",
-    "cena": "Zdarma",
-    "poloha": "Brno 602 00",
-    "datum": "265 x",
-    "popis": "📱 PŘENECHÁM REZERVACI – iPhone DUO 256 GB | Star White\r\n\r\nNabízím přenechání rezervace na nový Apple iPhone DUO 256 GB v elegantní barvě Star White (bílá).\r\n\r\n* Nový, nerozbalený kus.\r\n* Rezervace na prodejně v Brně \r\n* IHNED k vyzvednutí.\r\n* Faktura ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227657801/apple-iphone-duo-prenecham-rezervaci.php",
-    "obrazek": "https://www.bazos.cz/img/1t/801/227657801.jpg"
-  },
-  {
-    "id": "227620434",
-    "nazev": "Krycí skla pro Samsung S22",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "105 x",
-    "popis": "Věnuji nepoužitá krycí skla na Samsung S22, osobní předání v Jihlavě nebo možno odeslat po zaplacení poštovného předem.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227620434/kryci-skla-pro-samsung-s22.php",
-    "obrazek": "https://www.bazos.cz/img/1t/434/227620434.jpg"
-  },
-  {
-    "id": "227579320",
-    "nazev": "Chránící obaly",
-    "cena": "Zdarma",
-    "poloha": "Vsetín 756 63",
-    "datum": "156 x",
-    "popis": "Daruji obal Ornarto na iPhone 14 pro. Nový obal, nové ochrané sklo. 2x ochrana čoček fotoaparátu.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227579320/chranici-obaly.php",
-    "obrazek": "https://www.bazos.cz/img/1t/320/227579320.jpg"
-  },
-  {
-    "id": "227450082",
-    "nazev": "Bezdrátová nabíjecí podložka",
-    "cena": "Zdarma",
-    "poloha": "Brno 602 00",
-    "datum": "128 x",
-    "popis": "Nabízím nepoužitou bezdrátovou nabíjecí podložku.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227450082/bezdratova-nabijeci-podlozka.php",
-    "obrazek": "https://www.bazos.cz/img/1t/082/227450082.jpg"
-  },
-  {
-    "id": "227364326",
-    "nazev": "držák na tablet/mobil do auta za sedačku (škoda)",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Orlicí 560 02",
-    "datum": "134 x",
-    "popis": "za odvoz",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227364326/drzak-na-tabletmobil-do-auta-za-sedacku-skoda.php",
-    "obrazek": "https://www.bazos.cz/img/1t/326/227364326.jpg"
-  },
-  {
-    "id": "227238504",
-    "nazev": "Prodám hodiny",
-    "cena": "Zdarma",
-    "poloha": "Nový Jičín 744 01",
-    "datum": "180 x",
-    "popis": "Prodám Chytré hodinky Garett Kids Vibe AI 4G -\r\nrůžové. Pořízení 11/2025 (doklad mám) za cenu 2700,-Kč. Volání, GPS ne. Bez poškození. Osobní odběr, Frenštát pod Radhoštěm.\r\n\r\nCENA DOHODOU.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227238504/prodam-hodiny.php",
-    "obrazek": "https://www.bazos.cz/img/1t/504/227238504.jpg"
-  },
-  {
-    "id": "227222563",
-    "nazev": "Ochranné sklo iPhone 5S zdarma",
-    "cena": "Zdarma",
-    "poloha": "Břeclav 692 01",
-    "datum": "382 x",
-    "popis": "Nabízím za odvoz nebo za poštovné krycí sklo na iPhone 5S. Omylem otevřené, vybral jsem špatný typ telefonu.\r\n(Když si zajistíte podací kód, mohu i poslat Balíkovnou/Alzaboxem.)",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227222563/ochranne-sklo-iphone-5s-za-odvoz.php",
-    "obrazek": "https://www.bazos.cz/img/1t/563/227222563.jpg"
-  },
-  {
-    "id": "227213862",
-    "nazev": "PRODÁM iPhone 17 Pro Max & iPhone Air",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Labem 400 11",
-    "datum": "968 x",
-    "popis": "PRODÁM iPhone 17 Pro Max & iPhone Air\r\n\r\nOba telefony používané od října 2025.\r\n\r\niPhone 17 Pro Max – Cosmic Orange, 256 GB\r\n\r\n* Kondice baterie 92 %\r\n* 395 nabíjecích cyklů\r\n* Ochranné tvrzené sklo a ochrana fotoaparátu\r\n* Lehké barevné změny povrch ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227213862/prodam-iphone-17-pro-max-iphone-air.php",
-    "obrazek": "https://www.bazos.cz/img/1t/862/227213862.jpg"
-  },
-  {
-    "id": "227198473",
-    "nazev": "Pouzdro na Samsung Galaxy A125",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Orlicí 564 01",
-    "datum": "135 x",
-    "popis": "prodám nové růžové pouzdro na Samsung Galaxi A125. Pouzdro + šnúrka + ta věc na nalezení na kryt. \nCena co dáte…",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227198473/pouzdro-na-samsung-galaxy-a125.php",
-    "obrazek": "https://www.bazos.cz/img/1t/473/227198473.jpg"
-  },
-  {
-    "id": "227115897",
-    "nazev": "Vyměním",
-    "cena": "Zdarma",
-    "poloha": "Ústí nad Labem 400 02",
-    "datum": "534 x",
-    "popis": "Dobrý den.Měla bych na výměnu Samsung S25 ultra ,256 Gb .Starý je rok se zárukou v T-mobile.Je ve velmi dobrem stavu.Odzačatku s folii na displeji.Tak že žadný odětky.\r\nMela bych zájem o výměnu:Honor magic 8 Pro,Xiaomi 17 ultra nebo něco podobněho.Dě ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/227115897/vymenim.php",
-    "obrazek": "https://www.bazos.cz/img/1t/897/227115897.jpg?t=1796024097"
-  },
-  {
-    "id": "226958146",
-    "nazev": "Ochranné sklo proti poškrábání Samsung j5 2017",
-    "cena": "Zdarma",
-    "poloha": "Semily 512 51",
-    "datum": "194 x",
-    "popis": "Nabízím ochranné fólie na Samsung j5 2017",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226958146/ochranne-sklo-proti-poskrabani-samsung-j5-2017.php",
-    "obrazek": "https://www.bazos.cz/img/1t/146/226958146.jpg?t=1795720691"
-  },
-  {
-    "id": "226828056",
-    "nazev": "Kryt mobilu Motorola E",
-    "cena": "Zdarma",
-    "poloha": "Klatovy 339 01",
-    "datum": "152 x",
-    "popis": "Nový kryt mobilu Motorola E7. Chybná objednávka typu. Mám dva kusy.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226828056/kryt-mobilu-motorola-e.php",
-    "obrazek": "https://www.bazos.cz/img/1t/056/226828056.jpg"
-  },
-  {
-    "id": "226769816",
-    "nazev": "Držák na mobil na sklo",
-    "cena": "Zdarma",
-    "poloha": "Svitavy 568 02",
-    "datum": "153 x",
-    "popis": "Funkční držák na mobil o síle max 73 mm",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226769816/drzak-na-mobil-na-sklo.php",
-    "obrazek": "https://www.bazos.cz/img/1t/816/226769816.jpg?t=1795329088"
-  },
-  {
-    "id": "226767830",
-    "nazev": "Knizkove pouzdro na Xiaomi redmi 12C",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "160 x",
-    "popis": "Dobrý den, daruji za 1 kinder vajíčko toto nove,jednou pouzite knizkove pouzdro..jen osobní předání..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767830/knizkove-pouzdro-na-xiaomi-redmi-12c.php",
-    "obrazek": "https://www.bazos.cz/img/1t/830/226767830.jpg"
-  },
-  {
-    "id": "226767798",
-    "nazev": "2 kryty na Xiaomi 10C/12C,1 kryt na 13 C",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "171 x",
-    "popis": "Dobry den,vymenim za 4 kinder vajicka tyto obaly,klidne po jednom obalu,jsou použité,fialovy na 13C je novy..trpytkovany modry a ruzovy obal je prodany..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767798/3-kryty-na-xiaomi-10c12c1-kryt-na-13-c.php",
-    "obrazek": "https://www.bazos.cz/img/1t/798/226767798.jpg"
-  },
-  {
-    "id": "226767795",
-    "nazev": "Pouzdra na Xiaomi 10C nebo 12C",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "155 x",
-    "popis": "Dobry den,daruji 2 pouzdra na Xiaomi 10C nebo 12C,uplne nova,nepouzita skoro,jeden obal  za 1 kinder vajíčko.Modry obal jiz neni..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767795/pouzdra-na-xiaomi-10c-nebo-12c.php",
-    "obrazek": "https://www.bazos.cz/img/1t/795/226767795.jpg"
-  },
-  {
-    "id": "226767790",
-    "nazev": "Xiaomi redmi note 11",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "178 x",
-    "popis": "Dobry den,vymenim 3 kryty na Xiaomi redmi note 11 za jedny velke cokoladky Kinder,prosim jen osobni predani..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767790/xiaomi-redmi-note-11.php",
-    "obrazek": "https://www.bazos.cz/img/1t/790/226767790.jpg"
-  },
-  {
-    "id": "226767782",
-    "nazev": "2 obaly na Xiaomi 10C nebo 12C",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "199 x",
-    "popis": "Dobry den,daruji 2 nove nepouzite obaly na Xiaomi 10C nebo 12C,jeden kus za kinder vajíčko,klidně i jednotlive..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767782/2-obaly-na-xiaomi-10c-nebo-12c.php",
-    "obrazek": "https://www.bazos.cz/img/1t/782/226767782.jpg"
-  },
-  {
-    "id": "226767776",
-    "nazev": "Pouzdra na Xiaomi redmi 13C 5G",
-    "cena": "Zdarma",
-    "poloha": "Jihlava 586 01",
-    "datum": "165 x",
-    "popis": "Dobry den,daruji nove obaly na Xiaomi redmi 13C 5G,jeden obal za kinder vajíčko..",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226767776/pouzdra-na-xiaomi-redmi-13c-5g.php",
-    "obrazek": "https://www.bazos.cz/img/1t/776/226767776.jpg"
-  },
-  {
-    "id": "226756699",
-    "nazev": "Obaly pro Samsung S21 FE 5G",
-    "cena": "Zdarma",
-    "poloha": "Brno 628 00",
-    "datum": "392 x",
-    "popis": "Po prodeji telefonů mi doma zůstalo 6 obalů na telefon Samsung S21 FE: 3 nerozbalené/nepoužité a 3 použité. \r\n\r\nZa odvoz nebo cenu dopravy můžou být vaše.\r\n\r\nOsobní vyzvednutí Brno-Líšeň, případně pošlu Zásilkovnou (do 100 Kč).",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226756699/obaly-pro-samsung-s21-fe-5g.php",
-    "obrazek": "https://www.bazos.cz/img/1t/699/226756699.jpg?t=1795537816"
-  },
-  {
-    "id": "226636678",
-    "nazev": "Amazfir Bip 3",
-    "cena": "Zdarma",
-    "poloha": "Mělník 277 11",
-    "datum": "268 x",
-    "popis": "Chytré hodinky s nabíječkou. funkční. ale je trochu vycvochtane umístění pásku a tak ten občas vypadává. pásek mám taky, ale zadarmo nedám 😉 Mohu zaslat po platbě za dopravu předem.",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226636678/amazfir-bip-3.php",
-    "obrazek": "https://www.bazos.cz/img/1t/678/226636678.jpg"
-  },
-  {
-    "id": "226432686",
-    "nazev": "Daruji kryt a ochranná skla na iPhone, pravděpodobně 17 Pro",
-    "cena": "Zdarma",
-    "poloha": "Most 436 01",
-    "datum": "482 x",
-    "popis": "– 1× ochranný kryt\r\n– 2× ochranné sklo na displej (145 × 67 mm)\r\n– 2× ochranné sklo na zadní fotoaparát (61 × 32 mm)\r\n– sady pro nalepení\r\n\r\nPřesný model není ověřený, prosím porovnejte rozměry a tvar.\r\n\r\nVše zdarma. Jsem v Litvínově. Kdo má zájem, m ...",
-    "odkaz": "https://mobil.bazos.cz/inzerat/226432686/daruji-kryt-a-ochranna-skla-na-iphone-pravdepodobne-17-pro.php",
-    "obrazek": "https://www.bazos.cz/img/1t/686/226432686.jpg"
   }
 ]
