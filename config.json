@@ -3,7 +3,7 @@
   "hledat": "",
   "cena_od": 0,
   "cena_do": 0,
-  "zdarma": false,
-  "bez_prahy": false,
+  "zdarma": true,
+  "bez_prahy": true,
   "psc": ""
 }
