@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f07818">
+  <title>Bazoš Hlídač</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --orange: #f07818;
+      --orange-dark: #c95600;
+      --ink: #292521;
+      --muted: #716b65;
+      --line: #e8e1da;
+      --paper: #fff;
+      --background: #f6f3ef;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    header {
+      background: var(--orange);
+      color: #fff;
+      padding: 22px 18px;
+      box-shadow: 0 2px 8px #0002;
+    }
+    .header-inner, main {
+      width: min(100% - 28px, 920px);
+      margin: 0 auto;
+    }
+    .brand { margin: 0; font-size: 1.65rem; line-height: 1.2; }
+    .tagline { margin: 5px 0 0; color: #fff8f1; }
+    main { padding: 20px 0 48px; }
+    section {
+      margin-bottom: 18px;
+      padding: 19px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #4c29100a;
+    }
+    h2 { margin: 0 0 15px; font-size: 1.2rem; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: .9rem; font-weight: 650; }
+    input, select {
+      width: 100%;
+      min-height: 43px;
+      padding: 9px 11px;
+      border: 1px solid #cfc7bf;
+      border-radius: 7px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+    input:focus, select:focus, button:focus-visible, a:focus-visible {
+      outline: 3px solid #f0781866;
+      outline-offset: 2px;
+    }
+    .toggles { display: flex; flex-wrap: wrap; gap: 14px 22px; padding-top: 4px; }
+    .toggle { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+    .toggle input { width: 18px; min-height: 18px; height: 18px; accent-color: var(--orange); }
+    .buttons { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+    button, .listing-link {
+      min-height: 40px;
+      padding: 9px 13px;
+      border: 0;
+      border-radius: 7px;
+      background: var(--orange);
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button:hover, .listing-link:hover { background: var(--orange-dark); }
+    button.secondary { background: #f2ece6; color: var(--ink); }
+    button.secondary:hover { background: #e8ded4; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .help, .muted, .status { color: var(--muted); font-size: .9rem; }
+    .help { margin: 10px 0 0; }
+    .status { min-height: 1.4em; margin: 10px 0 0; }
+    .status.error { color: #a3261c; }
+    .status.success { color: #27623a; }
+    .token-warning {
+      margin: 12px 0 0;
+      padding: 10px 12px;
+      border-left: 3px solid var(--orange);
+      background: #fff7ee;
+      color: #574333;
+      font-size: .88rem;
+    }
+    .listings { display: grid; gap: 12px; }
+    .listing {
+      display: grid;
+      grid-template-columns: 132px minmax(0, 1fr);
+      gap: 15px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+    }
+    .listing img, .photo-placeholder {
+      width: 132px;
+      height: 116px;
+      border-radius: 6px;
+      object-fit: cover;
+      background: #f3eee9;
+    }
+    .photo-placeholder {
+      display: grid;
+      place-items: center;
+      color: #8c837a;
+      font-size: .8rem;
+    }
+    .listing h3 { margin: 0 0 3px; font-size: 1.02rem; line-height: 1.35; }
+    .price { margin: 0; color: var(--orange-dark); font-size: 1.08rem; font-weight: 750; }
+    .listing-meta { display: flex; flex-wrap: wrap; gap: 3px 13px; margin: 4px 0 7px; color: var(--muted); font-size: .85rem; }
+    .description { margin: 0 0 10px; white-space: pre-line; font-size: .9rem; }
+    .listing-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .listing-link, .hide-button { min-height: 36px; padding: 7px 10px; font-size: .88rem; }
+    .empty { margin: 0; color: var(--muted); }
+    @media (max-width: 560px) {
+      header { padding: 18px 0; }
+      .brand { font-size: 1.45rem; }
+      section { padding: 15px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .listing { grid-template-columns: 92px minmax(0, 1fr); gap: 11px; padding: 9px; }
+      .listing img, .photo-placeholder { width: 92px; height: 92px; }
+      .description { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+      .listing-link, .hide-button { min-height: 34px; padding: 6px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1 class="brand">Bazoš Hlídač</h1>
+      <p class="tagline">Nové inzeráty a nastavení vašeho hlídání</p>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="filters-title">
+      <h2 id="filters-title">Nastavení hlídače</h2>
+      <form id="config-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="rubrika">Rubrika</label>
+            <select id="rubrika" name="rubrika">
+              <option value="elektro">Elektro</option>
+              <option value="pc">Počítače</option>
+              <option value="mobil">Mobily</option>
+              <option value="nabytek">Nábytek</option>
+              <option value="knihy">Knihy</option>
+              <option value="dum">Dům a zahrada</option>
+              <option value="deti">Děti</option>
+              <option value="obleceni">Oblečení</option>
+              <option value="sport">Sport</option>
+              <option value="auto">Auto</option>
+              <option value="hudba">Hudba</option>
+              <option value="foto">Foto</option>
+              <option value="ostatni">Ostatní</option>
+              <option value="vse">Všechny</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="hledat">Hledat</label>
+            <input id="hledat" name="hledat" type="search" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="cena_od">Cena od (Kč)</label>
+            <input id="cena_od" name="cena_od" type="number" min="0" step="1" required>
+          </div>
+          <div class="field">
+            <label for="cena_do">Cena do (Kč)</label>
+            <input id="cena_do" name="cena_do" type="number" min="0" step="1" required>
+          </div>
+          <div class="field">
+            <label for="psc">PSČ</label>
+            <input id="psc" name="psc" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="např. 60200">
+          </div>
+          <div class="field">
+            <label>Další filtry</label>
+            <div class="toggles">
+              <label class="toggle"><input id="zdarma" name="zdarma" type="checkbox"> Jen zdarma</label>
+              <label class="toggle"><input id="bez_prahy" name="bez_prahy" type="checkbox"> Mimo Prahu</label>
+            </div>
+          </div>
+        </div>
+        <div class="buttons">
+          <button type="submit" id="save-config">Uložit nastavení do repozitáře</button>
+          <button type="button" class="secondary" id="run-workflow">Spustit hlídače</button>
+        </div>
+        <p id="config-status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="token-title">
+      <h2 id="token-title">GitHub přístup</h2>
+      <div class="field">
+        <label for="pat">Personal Access Token</label>
+        <input id="pat" type="password" autocomplete="new-password" spellcheck="false" placeholder="github_pat_…">
+      </div>
+      <div class="buttons">
+        <button type="button" class="secondary" id="save-token">Uložit token v tomto prohlížeči</button>
+      </div>
+      <p class="token-warning">Token se ukládá do localStorage tohoto prohlížeče. Použijte pouze fine-grained token omezený na tento repozitář s oprávněním Contents: read/write a Actions: write. Každý, kdo získá přístup k tomuto prohlížeči nebo stránce, může token zneužít; po použití jej můžete odvolat v GitHubu.</p>
+      <p id="token-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="listings-title">
+      <h2 id="listings-title">Zachycené inzeráty</h2>
+      <div class="buttons" style="margin: -5px 0 12px">
+        <button type="button" class="secondary" id="toggle-hidden">Zobrazit skryté inzeráty</button>
+      </div>
+      <div id="listings" class="listings" aria-live="polite">
+        <p class="empty">Načítám inzeráty…</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    "use strict";
+    const OWNER = "cs2fuckyou";
+    const REPO = "Bazos";
+    const BRANCH = "main";
+    const WORKFLOW = "hlidac.yml";
+    const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+    const TOKEN_KEY = "bazos_github_pat";
+    const HIDDEN_KEY = "bazos_hidden_listings";
+    const form = document.querySelector("#config-form");
+    const configStatus = document.querySelector("#config-status");
+    const tokenStatus = document.querySelector("#token-status");
+    const listingContainer = document.querySelector("#listings");
+    const tokenInput = document.querySelector("#pat");
+    let showHidden = false;
+
+    function showStatus(element, message, isError = false) {
+      element.textContent = message;
+      element.className = `status${message ? (isError ? " error" : " success") : ""}`;
+    }
+
+    function token() {
+      return localStorage.getItem(TOKEN_KEY) || "";
+    }
+
+    async function github(path, options = {}) {
+      const headers = { Accept: "application/vnd.github+json", ...options.headers };
+      if (token()) headers.Authorization = `Bearer ${token()}`;
+      const response = await fetch(`${API}${path}`, { ...options, headers });
+      if (!response.ok) {
+        let detail = "";
+        try {
+          const error = await response.json();
+          detail = error.message || "";
+        } catch (_) {
+          detail = response.statusText;
+        }
+        throw new Error(`GitHub API (${response.status}): ${detail || response.statusText}`);
+      }
+      return response.status === 204 ? null : response.json();
+    }
+
+    function decodeContent(encoded) {
+      const binary = atob(encoded.replace(/\s/g, ""));
+      const bytes = Uint8Array.from(binary, character => character.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
+    function encodeContent(value) {
+      const bytes = new TextEncoder().encode(value);
+      let binary = "";
+      bytes.forEach(byte => { binary += String.fromCharCode(byte); });
+      return btoa(binary);
+    }
+
+    function applyConfig(config) {
+      for (const key of ["rubrika", "hledat", "cena_od", "cena_do", "psc"]) {
+        const field = form.elements.namedItem(key);
+        field.value = config[key] ?? "";
+      }
+      form.elements.namedItem("zdarma").checked = Boolean(config.zdarma);
+      form.elements.namedItem("bez_prahy").checked = Boolean(config.bez_prahy);
+    }
+
+    function collectConfig() {
+      const config = {
+        rubrika: form.elements.namedItem("rubrika").value,
+        hledat: form.elements.namedItem("hledat").value.trim(),
+        cena_od: Number(form.elements.namedItem("cena_od").value),
+        cena_do: Number(form.elements.namedItem("cena_do").value),
+        zdarma: form.elements.namedItem("zdarma").checked,
+        bez_prahy: form.elements.namedItem("bez_prahy").checked,
+        psc: form.elements.namedItem("psc").value.replace(/\D/g, "")
+      };
+      if (!Number.isInteger(config.cena_od) || !Number.isInteger(config.cena_do) ||
+          config.cena_od < 0 || config.cena_do < config.cena_od) {
+        throw new Error("Zkontrolujte zadané rozmezí cen.");
+      }
+      return config;
+    }
+
+    function addText(parent, tag, className, value) {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      element.textContent = value || "";
+      parent.append(element);
+      return element;
+    }
+
+    function renderListing(item, hidden) {
+      const card = document.createElement("article");
+      card.className = "listing";
+      const imageUrl = item.obrazek || item.obrazek_url || item.image || "";
+      if (imageUrl) {
+        const image = document.createElement("img");
+        image.src = imageUrl;
+        image.alt = item.nazev ? `Fotografie: ${item.nazev}` : "Fotografie inzerátu";
+        image.loading = "lazy";
+        image.onerror = () => {
+          const placeholder = document.createElement("div");
+          placeholder.className = "photo-placeholder";
+          placeholder.textContent = "Bez fotografie";
+          image.replaceWith(placeholder);
+        };
+        card.append(image);
+      } else {
+        addText(card, "div", "photo-placeholder", "Bez fotografie");
+      }
+
+      const content = document.createElement("div");
+      addText(content, "h3", "", item.nazev || "Inzerát");
+      addText(content, "p", "price", item.cena || "Cena neuvedena");
+      const metadata = document.createElement("p");
+      metadata.className = "listing-meta";
+      addText(metadata, "span", "", item.poloha || "Lokalita neuvedena");
+      addText(metadata, "span", "", item.datum || "Datum neuvedeno");
+      content.append(metadata);
+      if (item.popis) addText(content, "p", "description", item.popis);
+
+      const actions = document.createElement("div");
+      actions.className = "listing-actions";
+      if (item.odkaz) {
+        const link = document.createElement("a");
+        link.className = "listing-link";
+        link.href = item.odkaz;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Zobrazit na Bazoši";
+        actions.append(link);
+      }
+      const hide = document.createElement("button");
+      hide.className = "secondary hide-button";
+      hide.type = "button";
+      hide.textContent = hidden ? "Zobrazit" : "Skrýt";
+      hide.addEventListener("click", () => {
+        const hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
+        if (hiddenIds.has(item.id)) hiddenIds.delete(item.id);
+        else hiddenIds.add(item.id);
+        localStorage.setItem(HIDDEN_KEY, JSON.stringify([...hiddenIds]));
+        loadFeed();
+      });
+      actions.append(hide);
+      content.append(actions);
+      card.append(content);
+      card.hidden = hidden && !showHidden;
+      return card;
+    }
+
+    async function loadFeed() {
+      const response = await fetch("./feed.json", { cache: "no-store" });
+      if (!response.ok) throw new Error(`Feed se nepodařilo načíst (${response.status}).`);
+      const items = await response.json();
+      const hiddenIds = new Set(JSON.parse(localStorage.getItem(HIDDEN_KEY) || "[]"));
+      listingContainer.replaceChildren();
+      if (!Array.isArray(items) || items.length === 0) {
+        addText(listingContainer, "p", "empty", "Zatím nebyly zachyceny žádné inzeráty.");
+        return;
+      }
+      let visible = 0;
+      for (const item of items) {
+        const hidden = hiddenIds.has(item.id);
+        listingContainer.append(renderListing(item, hidden));
+        if (!hidden || showHidden) visible++;
+      }
+      if (visible === 0) addText(listingContainer, "p", "empty", "Všechny inzeráty jsou skryté.");
+    }
+
+    document.querySelector("#toggle-hidden").addEventListener("click", event => {
+      showHidden = !showHidden;
+      event.currentTarget.textContent = showHidden ? "Skrýt skryté inzeráty" : "Zobrazit skryté inzeráty";
+      loadFeed().catch(error => showStatus(configStatus, error.message, true));
+    });
+
+    async function loadConfig() {
+      const file = await github(`/contents/config.json?ref=${encodeURIComponent(BRANCH)}`);
+      applyConfig(JSON.parse(decodeContent(file.content)));
+    }
+
+    document.querySelector("#save-token").addEventListener("click", () => {
+      const value = tokenInput.value.trim();
+      if (!value) {
+        localStorage.removeItem(TOKEN_KEY);
+        showStatus(tokenStatus, "Token byl z tohoto prohlížeče odstraněn.");
+        return;
+      }
+      localStorage.setItem(TOKEN_KEY, value);
+      showStatus(tokenStatus, "Token je uložen pouze v tomto prohlížeči.");
+    });
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const button = document.querySelector("#save-config");
+      button.disabled = true;
+      showStatus(configStatus, "Ukládám konfiguraci…");
+      try {
+        if (!token()) throw new Error("Nejprve zadejte a uložte GitHub token.");
+        const config = collectConfig();
+        const file = await github(`/contents/config.json?ref=${encodeURIComponent(BRANCH)}`);
+        const updated = await github("/contents/config.json", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: "Update Bazoš watcher configuration",
+            content: encodeContent(`${JSON.stringify(config, null, 2)}\n`),
+            sha: file.sha,
+            branch: BRANCH
+          })
+        });
+        showStatus(configStatus, `Konfigurace uložena do commitu ${updated.commit.sha.slice(0, 7)}.`);
+      } catch (error) {
+        showStatus(configStatus, error.message, true);
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    document.querySelector("#run-workflow").addEventListener("click", async event => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      showStatus(configStatus, "Spouštím workflow…");
+      try {
+        if (!token()) throw new Error("Nejprve zadejte a uložte GitHub token.");
+        await github(`/actions/workflows/${WORKFLOW}/dispatches`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ref: BRANCH })
+        });
+        showStatus(configStatus, "Workflow bylo spuštěno. Nové výsledky se zobrazí po doběhnutí akce.");
+      } catch (error) {
+        showStatus(configStatus, error.message, true);
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    tokenInput.value = token();
+    loadConfig().catch(error => showStatus(configStatus, `Konfiguraci se nepodařilo načíst: ${error.message}`, true));
+    loadFeed().catch(error => {
+      listingContainer.replaceChildren();
+      addText(listingContainer, "p", "empty", `Feed se nepodařilo načíst: ${error.message}`);
+    });
+  </script>
+</body>
+</html>
