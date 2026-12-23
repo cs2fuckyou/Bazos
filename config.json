@@ -2,8 +2,8 @@
   "rubrika": "elektro",
   "hledat": "",
   "cena_od": 0,
-  "cena_do": 10000,
+  "cena_do": 0,
   "zdarma": false,
-  "bez_prahy": true,
+  "bez_prahy": false,
   "psc": ""
 }
