@@ -1,5 +1,55 @@
 [
   {
+    "id": "228124886",
+    "nazev": "Alza plus + slevovy kod 20%",
+    "cena": "Zdarma",
+    "poloha": "Kolín 282 01",
+    "datum": "19 x",
+    "popis": "2vK2M2kRvnAd\n\nSlevovy kod na clenstvi alzaplus+",
+    "odkaz": "https://elektro.bazos.cz/inzerat/228124886/alza-slevovy-kod.php",
+    "obrazek": "https://www.bazos.cz/img/1t/886/228124886.jpg"
+  },
+  {
+    "id": "228124767",
+    "nazev": "Suť -  Cihly a tvárnice.",
+    "cena": "Zdarma",
+    "poloha": "Opava 747 41",
+    "datum": "12 x",
+    "popis": "Daruji suť z demolice. Cihly,tvárnice beton, trochu hlíny.  Suť je uložená v Mokrých Lazcích. Po dohodě můžu zajistit odvoz. V okolí Mokrých Lazcu zajistím dovoz zdarma.",
+    "odkaz": "https://dum.bazos.cz/inzerat/228124767/sut-cihly-a-tvarnice.php",
+    "obrazek": "https://www.bazos.cz/img/1t/767/228124767.jpg"
+  },
+  {
+    "id": "228124827",
+    "nazev": "Skládací koloběžka Alcore Scout",
+    "cena": "Zdarma",
+    "poloha": "Kutná Hora 284 01",
+    "datum": "16 x",
+    "popis": "ježděná, ale v dobrém stavu, k prohlédnutí, vyzkoušení a odběru v Kutné Hoře",
+    "odkaz": "https://sport.bazos.cz/inzerat/228124827/skladaci-kolobezka-alcore-scout.php",
+    "obrazek": "https://www.bazos.cz/img/1t/827/228124827.jpg?t=1798158967"
+  },
+  {
+    "id": "228124469",
+    "nazev": "Peugeot 300",
+    "cena": "Zdarma",
+    "poloha": "Hradec Králové 500 02",
+    "datum": "67 x",
+    "popis": "Daruji peugeota za odvoz!!\nVolejte na číslo:732 510 121",
+    "odkaz": "https://auto.bazos.cz/inzerat/228124469/peugeot-300.php",
+    "obrazek": "https://www.bazos.cz/img/1t/469/228124469.jpg?t=1798157166"
+  },
+  {
+    "id": "228125422",
+    "nazev": "Sushi set háčkovaný",
+    "cena": "Zdarma",
+    "poloha": "Plzeň 323 00",
+    "datum": "2 x",
+    "popis": "Sushi set háčkovaný \r\nCena dohodou",
+    "odkaz": "https://ostatni.bazos.cz/inzerat/228125422/sushi-set-hackovany.php",
+    "obrazek": "https://www.bazos.cz/img/1t/422/228125422.jpg"
+  },
+  {
     "id": "228122931",
     "nazev": "Parní čistič Concept",
     "cena": "Zdarma",
@@ -948,55 +998,5 @@
     "popis": "Daruji za odvoz celou hromadu prázdných kufrů Parkside. Pouze vše najednou, nerezervuji",
     "odkaz": "https://dum.bazos.cz/inzerat/228094365/kufry-parkside.php",
     "obrazek": "https://www.bazos.cz/img/1t/365/228094365.jpg"
-  },
-  {
-    "id": "228066331",
-    "nazev": "Skříň, židle, stromeček",
-    "cena": "Zdarma",
-    "poloha": "Ostrava 709 00",
-    "datum": "93 x",
-    "popis": "Skříň, jedna židle a vánoční stromeček za odvoz. Pouze vše dohromady.\r\nJen osobní odběr Ostrava - Mar. Hory.",
-    "odkaz": "https://dum.bazos.cz/inzerat/228066331/vybaveni-domacnosti-vse-za-500-kc.php",
-    "obrazek": "https://www.bazos.cz/img/1t/331/228066331.jpg?t=1798034059"
-  },
-  {
-    "id": "227397104",
-    "nazev": "Jídelní židlička  PegPerego prima pappa diner za odvoz",
-    "cena": "Zdarma",
-    "poloha": "Brno 618 00",
-    "datum": "376 x",
-    "popis": "Koupena zde na bazoši za 1200, daruji za odvoz. Špinavý pás, upadává krytka, jinak plně funkční.",
-    "odkaz": "https://deti.bazos.cz/inzerat/227397104/jidelni-zidlicka-pegperego-prima-pappa-diner.php",
-    "obrazek": "https://www.bazos.cz/img/1t/104/227397104.jpg?t=1798042008"
-  },
-  {
-    "id": "228099696",
-    "nazev": "Dětský regál / botník (za odvoz)",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 301 00",
-    "datum": "24 x",
-    "popis": "Daruji dětský regál/botník. Náleží k němu textilní pořadače, jsou součástí, jen nejsou nafoceny. Za odvoz.",
-    "odkaz": "https://deti.bazos.cz/inzerat/228099696/detsky-regal.php",
-    "obrazek": "https://www.bazos.cz/img/1t/696/228099696.jpg?t=1798047810"
-  },
-  {
-    "id": "228099642",
-    "nazev": "Dětská vanička Ikea (za odvoz)",
-    "cena": "Zdarma",
-    "poloha": "Plzeň 301 00",
-    "datum": "17 x",
-    "popis": "Daruji dětskou vaničku IKEA. Za odvoz.",
-    "odkaz": "https://deti.bazos.cz/inzerat/228099642/detska-vanicka-ikea.php",
-    "obrazek": "https://www.bazos.cz/img/1t/642/228099642.jpg?t=1798047732"
-  },
-  {
-    "id": "228096261",
-    "nazev": "Hračky -  různé pro menší děti",
-    "cena": "Zdarma",
-    "poloha": "Prachatice 384 11",
-    "datum": "23 x",
-    "popis": "Autíčka a kostky, robotický pejsek, atd. viz foto\nVěnuji za odvoz nebo pošlu za poštovné.",
-    "odkaz": "https://deti.bazos.cz/inzerat/228096261/hracky-ruzne-pro-mensi-deti.php",
-    "obrazek": "https://www.bazos.cz/img/1t/261/228096261.jpg"
   }
 ]
